@@ -38,22 +38,6 @@ proxies:
   client-fingerprint: qq
   grpc-opts:
     grpc-service-name: mc.yandex.ru
-- name: 🇭🇰 HK [R] | 170.168.32.125
-  type: vless
-  server: 170.168.32.125
-  port: 443
-  uuid: 148917bd-0b37-42b8-98f4-aa94ca73e75a
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  reality-opts:
-    public-key: tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0
-    short-id: 6d
-  servername: travel.yandex.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
 - name: 🇫🇮 FI [R] | 2.27.122.255
   type: vless
   server: 2.27.122.255
@@ -70,22 +54,32 @@ proxies:
   servername: sun9-37.userapi.com
   flow: xtls-rprx-vision
   client-fingerprint: qq
-- name: 🇮🇹 IT [R] | 179.255.190.88
+- name: 🇫🇷 FR [xhttp] | 45.67.215.204
   type: vless
-  server: 179.255.190.88
+  server: 45.67.215.204
   port: 443
-  uuid: 148917bd-0b37-42b8-98f4-aa94ca73e75a
+  uuid: 5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c
   udp: true
   skip-cert-verify: true
-  network: tcp
+  network: xhttp
   encryption: none
   tls: true
-  reality-opts:
-    public-key: tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0
-    short-id: 065861068f65e954
-  servername: travel.yandex.ru
-  flow: xtls-rprx-vision
+  servername: mama1472.baklajann.ru
+  client-fingerprint: qq
+- name: 🇫🇮 FI [grpc] | 45.80.69.225
+  type: vless
+  server: 45.80.69.225
+  port: 443
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  udp: true
+  skip-cert-verify: true
+  network: grpc
+  encryption: none
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
   client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
 - name: 🇩🇪 DE [grpc] | marigold.gerqix.online
   type: vless
   server: marigold.gerqix.online
@@ -100,32 +94,34 @@ proxies:
   client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: glush.de5.v1
-- name: 🇱🇻 LV [grpc] | 194.156.117.6
+- name: 🇩🇪 DE [grpc] | 188.225.74.36
   type: vless
-  server: 194.156.117.6
+  server: 188.225.74.36
   port: 443
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  uuid: 59053de5-a704-4cd5-b595-4298745f1fe4
   udp: true
   skip-cert-verify: true
   network: grpc
   encryption: none
   tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  servername: kk-22542220.testkknegr.online
   client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇩🇪 DE [xhttp] | riverside.elvano.website
+    grpc-service-name: vlgrpc
+- name: 🇩🇪 DE [grpc] | 72.56.1.44
   type: vless
-  server: riverside.elvano.website
+  server: 72.56.1.44
   port: 443
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   udp: true
   skip-cert-verify: true
-  network: xhttp
+  network: grpc
   encryption: none
   tls: true
-  servername: riverside.elvano.website
+  servername: windlass.gerqix.online
   client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: glush.de2.v1
 - name: 🇩🇪 DE [grpc] | 5.129.253.99
   type: vless
   server: 5.129.253.99
@@ -140,44 +136,6 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: glush.de4.v1
-- name: 🇩🇪 DE [xhttp] | 5.129.253.99
-  type: vless
-  server: 5.129.253.99
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: riverside.elvano.website
-  client-fingerprint: firefox
-- name: 🇩🇪 DE [grpc] | pebble.gerqix.online
-  type: vless
-  server: pebble.gerqix.online
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  udp: true
-  skip-cert-verify: true
-  network: grpc
-  encryption: none
-  tls: true
-  servername: windlass.gerqix.online
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: glush.de2.v1
-- name: 🇺🇸 US [xhttp] | 109.172.87.68
-  type: vless
-  server: 109.172.87.68
-  port: 443
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: rusamicro67.richhoodfoc.com
-  client-fingerprint: qq
 - name: 🇩🇪 DE [grpc] | copperleaf.gerqix.online
   type: vless
   server: copperleaf.gerqix.online
@@ -192,6 +150,66 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: glush.de4.v1
+- name: 🇩🇪 DE [grpc] | pebble.gerqix.online
+  type: vless
+  server: pebble.gerqix.online
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  skip-cert-verify: true
+  network: grpc
+  encryption: none
+  tls: true
+  servername: windlass.gerqix.online
+  client-fingerprint: random
+  grpc-opts:
+    grpc-service-name: glush.de2.v1
+- name: 🇩🇪 DE [grpc] | 5.129.253.99 (2)
+  type: vless
+  server: 5.129.253.99
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  skip-cert-verify: true
+  network: grpc
+  encryption: none
+  tls: true
+  servername: marigold.gerqix.online
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+- name: 🇩🇪 DE [ws] | files-qzgs.login.opendns.stream
+  type: vless
+  server: files-qzgs.login.opendns.stream
+  port: 443
+  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: files-qzgs.login.opendns.stream
+  client-fingerprint: qq
+  ws-opts:
+    path: /origin/246825491/fetch
+    headers:
+      Host: files-qzgs.login.opendns.stream
+- name: 🇩🇪 DE [ws] | 185.178.208.167
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: sw-api.telemetryapi.org
+  client-fingerprint: firefox
+  ws-opts:
+    path: /api/v2/client/session/connect
+    headers:
+      Host: sw-api.telemetryapi.org
 - name: 🇳🇱 NL  | 171.22.183.167
   type: vless
   server: 171.22.183.167
@@ -219,9 +237,9 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇩🇪 DE [ws] | woodgrain.filnex.baby
+- name: 🇩🇪 DE [ws] | 81.200.158.26
   type: vless
-  server: woodgrain.filnex.baby
+  server: 81.200.158.26
   port: 443
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   udp: true
@@ -229,27 +247,12 @@ proxies:
   network: ws
   encryption: none
   tls: true
-  servername: larchbank.elvano.website
+  servername: bookcloth.merlano.monster
+  client-fingerprint: chrome
   ws-opts:
     path: /api/de2/stream
     headers:
-      Host: woodgrain.filnex.baby
-- name: 🇩🇪 DE [ws] | 185.178.208.167
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: sw-api.telemetryapi.org
-  client-fingerprint: qq
-  ws-opts:
-    path: /api/v2/client/session/connect
-    headers:
-      Host: sw-api.telemetryapi.org
+      Host: foliose.merlano.monster
 - name: 🇩🇪 DE [ws] | sw-api.telemetryapi.org
   type: vless
   server: sw-api.telemetryapi.org
@@ -266,17 +269,38 @@ proxies:
     path: /api/v2/client/session/connect
     headers:
       Host: sw-api.telemetryapi.org
-- name: 🇳🇱 NL  | 171.22.183.167 (2)
+- name: 🇩🇪 DE [ws] | woodgrain.filnex.baby
   type: vless
-  server: 171.22.183.167
+  server: woodgrain.filnex.baby
   port: 443
-  uuid: 04920673-035c-410d-94e4-5b1469d3fb6f
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   udp: true
   skip-cert-verify: true
-  network: tcp
+  network: ws
   encryption: none
   tls: true
-  flow: xtls-rprx-vision
+  servername: larchbank.elvano.website
+  client-fingerprint: firefox
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: larchbank.elvano.website
+- name: 🇳🇱 NL [ws] | 5.23.53.44
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: baza221.wba-pn.ru
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
 - name: 🇩🇪 DE [ws] | 72.56.1.44
   type: vless
   server: 72.56.1.44
@@ -293,19 +317,47 @@ proxies:
     path: /api/de2/stream
     headers:
       Host: woodgrain.filnex.baby
+- name: 🇩🇪 DE [ws] | foliose.merlano.monster
+  type: vless
+  server: foliose.merlano.monster
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: bookcloth.merlano.monster
+  client-fingerprint: firefox
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: foliose.merlano.monster
+- name: 🇳🇱 NL  | 171.22.183.167 (2)
+  type: vless
+  server: 171.22.183.167
+  port: 443
+  uuid: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇳🇱 NL [R][grpc] | 51.250.35.127
-  - 🇭🇰 HK [R] | 170.168.32.125
   - 🇫🇮 FI [R] | 2.27.122.255
-  - 🇮🇹 IT [R] | 179.255.190.88
+  - 🇫🇷 FR [xhttp] | 45.67.215.204
+  - 🇫🇮 FI [grpc] | 45.80.69.225
   - 🇩🇪 DE [grpc] | marigold.gerqix.online
-  - 🇱🇻 LV [grpc] | 194.156.117.6
-  - 🇩🇪 DE [xhttp] | riverside.elvano.website
+  - 🇩🇪 DE [grpc] | 188.225.74.36
+  - 🇩🇪 DE [grpc] | 72.56.1.44
   - 🇩🇪 DE [grpc] | 5.129.253.99
-  - 🇩🇪 DE [xhttp] | 5.129.253.99
+  - 🇩🇪 DE [grpc] | copperleaf.gerqix.online
   - 🇩🇪 DE [grpc] | pebble.gerqix.online
   url: https://www.google.com/generate_204
   interval: 300
@@ -315,24 +367,27 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇳🇱 NL [R][grpc] | 51.250.35.127
-  - 🇭🇰 HK [R] | 170.168.32.125
   - 🇫🇮 FI [R] | 2.27.122.255
-  - 🇮🇹 IT [R] | 179.255.190.88
+  - 🇫🇷 FR [xhttp] | 45.67.215.204
+  - 🇫🇮 FI [grpc] | 45.80.69.225
   - 🇩🇪 DE [grpc] | marigold.gerqix.online
-  - 🇱🇻 LV [grpc] | 194.156.117.6
-  - 🇩🇪 DE [xhttp] | riverside.elvano.website
+  - 🇩🇪 DE [grpc] | 188.225.74.36
+  - 🇩🇪 DE [grpc] | 72.56.1.44
   - 🇩🇪 DE [grpc] | 5.129.253.99
-  - 🇩🇪 DE [xhttp] | 5.129.253.99
-  - 🇩🇪 DE [grpc] | pebble.gerqix.online
-  - 🇺🇸 US [xhttp] | 109.172.87.68
   - 🇩🇪 DE [grpc] | copperleaf.gerqix.online
+  - 🇩🇪 DE [grpc] | pebble.gerqix.online
+  - 🇩🇪 DE [grpc] | 5.129.253.99 (2)
+  - 🇩🇪 DE [ws] | files-qzgs.login.opendns.stream
+  - 🇩🇪 DE [ws] | 185.178.208.167
   - 🇳🇱 NL  | 171.22.183.167
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇩🇪 DE [ws] | woodgrain.filnex.baby
-  - 🇩🇪 DE [ws] | 185.178.208.167
+  - 🇩🇪 DE [ws] | 81.200.158.26
   - 🇩🇪 DE [ws] | sw-api.telemetryapi.org
-  - 🇳🇱 NL  | 171.22.183.167 (2)
+  - 🇩🇪 DE [ws] | woodgrain.filnex.baby
+  - 🇳🇱 NL [ws] | 5.23.53.44
   - 🇩🇪 DE [ws] | 72.56.1.44
+  - 🇩🇪 DE [ws] | foliose.merlano.monster
+  - 🇳🇱 NL  | 171.22.183.167 (2)
 - name: 🎯 Direct
   type: select
   proxies:
