@@ -21,6 +21,21 @@ dns:
   - tls://8.8.8.8
   - tls://1.1.1.1
 proxies:
+- name: 🇰🇿 KZ [R] | 185.224.210.89
+  type: vless
+  server: 185.224.210.89
+  port: 443
+  uuid: 9f8eb995-e392-41e8-94c4-ba8d84c96030
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg
+    short-id: '31'
+  servername: google.com
+  client-fingerprint: chrome
 - name: 🇳🇱 NL [R] | 138.16.185.27
   type: vless
   server: 138.16.185.27
@@ -35,6 +50,36 @@ proxies:
     public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
   servername: ya.ru
   flow: xtls-rprx-vision
+  client-fingerprint: firefox
+- name: 🇳🇱 NL [R] | 138.16.160.132
+  type: vless
+  server: 138.16.160.132
+  port: 443
+  uuid: Fluffy_VPN-IrUwcGXw
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
+  servername: ya.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+- name: 🇩🇪 DE [R][xhttp] | 45.8.99.5
+  type: vless
+  server: 45.8.99.5
+  port: 443
+  uuid: 7f99eb58-5983-006e-9c02-d8cea49f7074
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: 0omtLHQHyKnV7w05maiOqvL5PvxdCQKw_zDqqgR28X8
+    short-id: 8d0ff3d6ec629371
+  servername: ozon.ru
   client-fingerprint: firefox
 - name: 🇫🇮 FI [R] | 2.27.122.255
   type: vless
@@ -52,166 +97,98 @@ proxies:
   servername: sun9-37.userapi.com
   flow: xtls-rprx-vision
   client-fingerprint: qq
-- name: 🇰🇿 KZ [R] | 45.8.98.88
+- name: 🇦🇪 AE [R] | 132.243.224.124
   type: vless
-  server: 45.8.98.88
+  server: 132.243.224.124
   port: 443
-  uuid: 403eb770-0355-4406-be4a-4f73ffc83b71
+  uuid: 99c6fe82-10c4-464f-bd78-121bd11d1190
   udp: true
   skip-cert-verify: true
   network: tcp
   encryption: none
   tls: true
   reality-opts:
-    public-key: XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc
-    short-id: e76f536369f582ce
-  servername: stats.vk-portal.net
+    public-key: T8jVNU_difut_8vfWLtX3XQquC_6IMhYnDDsRDEezVU
+    short-id: 0029266b181ad617
+  servername: eh.vk.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-- name: 🇫🇷 FR [xhttp] | 45.67.215.178
+- name: 🇲🇩 MD [grpc] | 188.225.38.82
   type: vless
-  server: 45.67.215.178
+  server: 188.225.38.82
   port: 443
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: 19.baklajann.ru
-  client-fingerprint: chrome
-- name: 🇫🇷 FR [xhttp] | 45.67.215.204
-  type: vless
-  server: 45.67.215.204
-  port: 443
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: 51.baklajann.ru
-  client-fingerprint: chrome
-- name: 🇫🇷 FR [xhttp] | 45.67.215.178 (2)
-  type: vless
-  server: 45.67.215.178
-  port: 443
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: mama544.baklajann.ru
-  client-fingerprint: chrome
-- name: 🇫🇷 FR [xhttp] | 45.67.215.204 (2)
-  type: vless
-  server: 45.67.215.204
-  port: 443
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: mama1472.baklajann.ru
-  client-fingerprint: chrome
-- name: 🇫🇷 FR [xhttp] | 45.67.215.204 (3)
-  type: vless
-  server: 45.67.215.204
-  port: 443
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: mamafrance.baklajann.ru
-  client-fingerprint: chrome
-- name: 🇱🇻 LV [grpc] | 194.156.117.6
-  type: vless
-  server: 194.156.117.6
-  port: 443
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
   udp: true
   skip-cert-verify: true
   network: grpc
   encryption: none
   tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  client-fingerprint: qq
+  servername: origin.dgmasterai.org
+  client-fingerprint: random
   grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇩🇪 DE [xhttp] | prairie.moltex.click
+    grpc-service-name: rpc.v2.ObjectService
+- name: 🇲🇩 MD [grpc] | 188.225.44.208
   type: vless
-  server: prairie.moltex.click
+  server: 188.225.44.208
   port: 443
-  uuid: 02bec13d-8897-4d17-a383-cb5e34fd9a4f
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: alderpond.moltex.click
-  client-fingerprint: firefox
-- name: 🇩🇪 DE [xhttp] | willowbank.moltex.click
-  type: vless
-  server: willowbank.moltex.click
-  port: 443
-  uuid: 02bec13d-8897-4d17-a383-cb5e34fd9a4f
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: daylily.moltex.click
-  client-fingerprint: firefox
-- name: 🇫🇮 FI [grpc] | 45.80.69.225
-  type: vless
-  server: 45.80.69.225
-  port: 443
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
   udp: true
   skip-cert-verify: true
   network: grpc
   encryption: none
   tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  client-fingerprint: firefox
+  servername: origin.dgmasterai.org
+  client-fingerprint: random
   grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇩🇪 DE [ws] | foliose.merlano.monster
+    grpc-service-name: rpc.v2.ObjectService
+- name: 🇬🇧 GB [xhttp] | 109.120.182.36
   type: vless
-  server: foliose.merlano.monster
+  server: 109.120.182.36
   port: 443
-  uuid: 02bec13d-8897-4d17-a383-cb5e34fd9a4f
+  uuid: 6f264529-b80e-4c58-a022-83148dccba1d
   udp: true
   skip-cert-verify: true
-  network: ws
+  network: xhttp
   encryption: none
   tls: true
-  servername: bookcloth.merlano.monster
+  servername: 6f264529.ferrin.uk
   client-fingerprint: firefox
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: bookcloth.merlano.monster
-- name: 🇩🇪 DE [ws] | 185.86.147.45
+- name: 🇬🇧 GB [xhttp] | 109.120.180.210
   type: vless
-  server: 185.86.147.45
+  server: 109.120.180.210
   port: 443
-  uuid: 5cf0f564-03d8-46d1-86bd-827a838362dd
+  uuid: fcf62c3d-55b3-458a-a610-4a2a1fafab24
   udp: true
   skip-cert-verify: true
-  network: ws
+  network: xhttp
   encryption: none
   tls: true
-  servername: mama.beryi.pro
+  servername: fcf62c3d.ferrin.uk
   client-fingerprint: firefox
-  ws-opts:
-    path: /itws
-    headers:
-      Host: mama.beryi.pro
+- name: 🇬🇧 GB [xhttp] | 109.120.182.36 (2)
+  type: vless
+  server: 109.120.182.36
+  port: 443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: fedcf544.ferrin.uk
+  client-fingerprint: firefox
+- name: 🇬🇧 GB [xhttp] | 109.120.183.151
+  type: vless
+  server: 109.120.183.151
+  port: 443
+  uuid: b5d2e38d-8125-4f52-8d58-f00c69e8f95f
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: b5d2e38d.ferrin.uk
+  client-fingerprint: firefox
 - name: 🇳🇱 NL [ws] | 5.23.53.44
   type: vless
   server: 5.23.53.44
@@ -223,7 +200,22 @@ proxies:
   encryption: none
   tls: true
   servername: baza221.wba-pn.ru
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
+- name: 🇳🇱 NL [ws] | leviko-ru0379.shopingggg.ir
+  type: vless
+  server: leviko-ru0379.shopingggg.ir
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: baza221.wba-pn.ru
   ws-opts:
     path: /
     headers:
@@ -239,176 +231,69 @@ proxies:
   encryption: none
   tls: true
   servername: baza221.wba-pn.ru
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: baza221.wba-pn.ru
-- name: 🇩🇪 DE [ws] | 185.178.208.167
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: sw-api.telemetryapi.org
-  client-fingerprint: qq
-  ws-opts:
-    path: /api/v2/client/session/connect
-    headers:
-      Host: sw-api.telemetryapi.org
-- name: 🇩🇪 DE [ws] | files-qzgs.login.opendns.stream
-  type: vless
-  server: files-qzgs.login.opendns.stream
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: files-qzgs.login.opendns.stream
-  client-fingerprint: firefox
-  ws-opts:
-    path: /origin/246825491/fetch
-    headers:
-      Host: files-qzgs.login.opendns.stream
-- name: 🇳🇱 NL [ws] | leviko-ru0379.shopingggg.ir
-  type: vless
-  server: leviko-ru0379.shopingggg.ir
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: baza221.wba-pn.ru
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: baza221.wba-pn.ru
-- name: 🇨🇭 CH  | 45.12.237.79
-  type: vless
-  server: 45.12.237.79
-  port: 443
-  uuid: fb721937-6284-4892-9cbd-c3ba2cb66b4a
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  servername: 45-12-237-79.sslip.io
-  flow: xtls-rprx-vision
-- name: 🇩🇪 DE  | 5.35.89.180
-  type: vless
-  server: 5.35.89.180
-  port: 443
-  uuid: fb721937-6284-0001-9cbd-c3ba2cb66b4a
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  servername: 5-35-89-180.sslip.io
-  flow: xtls-rprx-vision
-- name: 🇨🇭 CH [ws] | 5.35.89.180
-  type: vless
-  server: 5.35.89.180
-  port: 443
-  uuid: fb721937-6284-000c-9cbd-c3ba2cb66b4a
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: 5-35-89-180.sslip.io
-  client-fingerprint: firefox
-  ws-opts:
-    path: /transport/ws
-    headers:
-      Host: 5-35-89-180.sslip.io
-- name: 🇫🇮 FI  | 5.35.89.180
-  type: vless
-  server: 5.35.89.180
-  port: 443
-  uuid: fb721937-6284-0006-9cbd-c3ba2cb66b4a
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  servername: 5-35-89-180.sslip.io
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-- name: 🇫🇮 FI [ws] | 77.232.140.7
-  type: vless
-  server: 77.232.140.7
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
   client-fingerprint: chrome
   ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
+    path: /
     headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
-- name: 🇺🇸 US [ws] | 194.156.26.4
+      Host: baza221.wba-pn.ru
+- name: 🇩🇪 DE  | 188.225.27.63
   type: vless
-  server: 194.156.26.4
+  server: 188.225.27.63
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-d498006b6113
+  uuid: b2a8917d-0771-4b21-9a89-38bd57065c02
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  servername: quantumveritas.monster
+  client-fingerprint: firefox
+- name: 🇺🇸 US [ws] | 91.215.43.114
+  type: vless
+  server: 91.215.43.114
+  port: 443
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: 4kzs98enuqus.gametyrhewr06.workers.dev
-  client-fingerprint: firefox
+  servername: session.stream-stars.org
   ws-opts:
-    path: /stream/PANEL_ZEUS/d498006b6113
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
     headers:
-      Host: 4kzs98enuqus.gametyrhewr06.workers.dev
-- name: 🇺🇸 US [ws] | 194.156.26.20
+      Host: session.stream-stars.org
+- name: 🇹🇭 TH [ws] | 72.56.237.107
   type: vless
-  server: 194.156.26.20
+  server: 72.56.237.107
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-d617da6e0a54
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: qzzw7gegux3s.ersg587gatdd.workers.dev
-  client-fingerprint: firefox
+  servername: pg.fm6dw.dpdns.org
   ws-opts:
-    path: /stream/PANEL_ZEUS/d617da6e0a54
+    path: /?ed=2048
     headers:
-      Host: qzzw7gegux3s.ersg587gatdd.workers.dev
-- name: 🇩🇪 DE [ws] | sw-api.telemetryapi.org
+      Host: pg.fm6dw.dpdns.org
+- name: 🇸🇬 SG [ws] | 46.149.66.235
   type: vless
-  server: sw-api.telemetryapi.org
+  server: 46.149.66.235
   port: 443
-  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: sw-api.telemetryapi.org
-  client-fingerprint: firefox
+  servername: pg.fm6dw.dpdns.org
+  client-fingerprint: chrome
   ws-opts:
-    path: /api/v2/client/session/connect
+    path: /?ed=2048
     headers:
-      Host: sw-api.telemetryapi.org
+      Host: pg.fm6dw.dpdns.org
 - name: 🇯🇵 JP [ws] | 185.222.43.175
   type: vless
   server: 185.222.43.175
@@ -424,52 +309,51 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇰🇿 KZ [ws] | 91.219.23.76
+- name: 🇫🇮 FI [ws] | 77.232.140.7
   type: vless
-  server: 91.219.23.76
+  server: 77.232.140.7
   port: 443
-  uuid: c9b1161c-d30c-0002-821e-9e42942b45db
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: cataloguebroker.comparecarprices.org
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929f
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇩🇪 DE [ws] | 37.139.42.179
+  type: vless
+  server: 37.139.42.179
+  port: 443
+  uuid: a92573b2-9d32-4e0a-9c60-98a7232b7694
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: vivozim.vyvoz-musora.cc
   client-fingerprint: firefox
   ws-opts:
-    path: /media/ws/
+    path: /e8ws
     headers:
-      Host: cataloguebroker.comparecarprices.org
-- name: 🇩🇪 DE [ws] | 95.129.236.239
-  type: vless
-  server: 95.129.236.239
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: files-qzgs.login.opendns.stream
-  client-fingerprint: qq
-  ws-opts:
-    path: /origin/246825491/fetch
-    headers:
-      Host: files-qzgs.login.opendns.stream
+      Host: vivozim.vyvoz-musora.cc
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
+  - 🇰🇿 KZ [R] | 185.224.210.89
   - 🇳🇱 NL [R] | 138.16.185.27
+  - 🇳🇱 NL [R] | 138.16.160.132
+  - 🇩🇪 DE [R][xhttp] | 45.8.99.5
   - 🇫🇮 FI [R] | 2.27.122.255
-  - 🇰🇿 KZ [R] | 45.8.98.88
-  - 🇫🇷 FR [xhttp] | 45.67.215.178
-  - 🇫🇷 FR [xhttp] | 45.67.215.204
-  - 🇫🇷 FR [xhttp] | 45.67.215.178 (2)
-  - 🇫🇷 FR [xhttp] | 45.67.215.204 (2)
-  - 🇫🇷 FR [xhttp] | 45.67.215.204 (3)
-  - 🇱🇻 LV [grpc] | 194.156.117.6
-  - 🇩🇪 DE [xhttp] | prairie.moltex.click
+  - 🇦🇪 AE [R] | 132.243.224.124
+  - 🇲🇩 MD [grpc] | 188.225.38.82
+  - 🇲🇩 MD [grpc] | 188.225.44.208
+  - 🇬🇧 GB [xhttp] | 109.120.182.36
+  - 🇬🇧 GB [xhttp] | 109.120.180.210
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -477,36 +361,28 @@ proxy-groups:
   type: select
   proxies:
   - 🚀 Auto
+  - 🇰🇿 KZ [R] | 185.224.210.89
   - 🇳🇱 NL [R] | 138.16.185.27
+  - 🇳🇱 NL [R] | 138.16.160.132
+  - 🇩🇪 DE [R][xhttp] | 45.8.99.5
   - 🇫🇮 FI [R] | 2.27.122.255
-  - 🇰🇿 KZ [R] | 45.8.98.88
-  - 🇫🇷 FR [xhttp] | 45.67.215.178
-  - 🇫🇷 FR [xhttp] | 45.67.215.204
-  - 🇫🇷 FR [xhttp] | 45.67.215.178 (2)
-  - 🇫🇷 FR [xhttp] | 45.67.215.204 (2)
-  - 🇫🇷 FR [xhttp] | 45.67.215.204 (3)
-  - 🇱🇻 LV [grpc] | 194.156.117.6
-  - 🇩🇪 DE [xhttp] | prairie.moltex.click
-  - 🇩🇪 DE [xhttp] | willowbank.moltex.click
-  - 🇫🇮 FI [grpc] | 45.80.69.225
-  - 🇩🇪 DE [ws] | foliose.merlano.monster
-  - 🇩🇪 DE [ws] | 185.86.147.45
+  - 🇦🇪 AE [R] | 132.243.224.124
+  - 🇲🇩 MD [grpc] | 188.225.38.82
+  - 🇲🇩 MD [grpc] | 188.225.44.208
+  - 🇬🇧 GB [xhttp] | 109.120.182.36
+  - 🇬🇧 GB [xhttp] | 109.120.180.210
+  - 🇬🇧 GB [xhttp] | 109.120.182.36 (2)
+  - 🇬🇧 GB [xhttp] | 109.120.183.151
   - 🇳🇱 NL [ws] | 5.23.53.44
-  - 🇳🇱 NL [ws] | baza221.wba-pn.ru
-  - 🇩🇪 DE [ws] | 185.178.208.167
-  - 🇩🇪 DE [ws] | files-qzgs.login.opendns.stream
   - 🇳🇱 NL [ws] | leviko-ru0379.shopingggg.ir
-  - 🇨🇭 CH  | 45.12.237.79
-  - 🇩🇪 DE  | 5.35.89.180
-  - 🇨🇭 CH [ws] | 5.35.89.180
-  - 🇫🇮 FI  | 5.35.89.180
-  - 🇫🇮 FI [ws] | 77.232.140.7
-  - 🇺🇸 US [ws] | 194.156.26.4
-  - 🇺🇸 US [ws] | 194.156.26.20
-  - 🇩🇪 DE [ws] | sw-api.telemetryapi.org
+  - 🇳🇱 NL [ws] | baza221.wba-pn.ru
+  - 🇩🇪 DE  | 188.225.27.63
+  - 🇺🇸 US [ws] | 91.215.43.114
+  - 🇹🇭 TH [ws] | 72.56.237.107
+  - 🇸🇬 SG [ws] | 46.149.66.235
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇰🇿 KZ [ws] | 91.219.23.76
-  - 🇩🇪 DE [ws] | 95.129.236.239
+  - 🇫🇮 FI [ws] | 77.232.140.7
+  - 🇩🇪 DE [ws] | 37.139.42.179
 - name: 🎯 Direct
   type: select
   proxies:
