@@ -68,61 +68,62 @@ proxies:
   servername: stats.vk-portal.net
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-- name: 🇳🇱 NL [R] | 77.239.111.75
+- name: 🇰🇿 KZ [R] | 5.180.46.49
   type: vless
-  server: 77.239.111.75
+  server: 5.180.46.49
   port: 443
-  uuid: 9bc5dc3b-d2a9-4d5b-a85a-74b0e61d41ce
+  uuid: bfdd6e4b-3338-46f6-a2a3-e2b0a7a82902
   udp: true
   skip-cert-verify: true
   network: tcp
   encryption: none
   tls: true
   reality-opts:
-    public-key: bkQ2euy5Ls1EELvms1JGr4Bwey673s5CAvSs6b3XzwA
-  servername: ya.ru
+    public-key: nDp_HmsGvn3Qvd956JvYIK47hEVamtHDTznOgknZgW4
+    short-id: 65484b157d7fd224
+  servername: stats.vk-portal.net
   flow: xtls-rprx-vision
-  client-fingerprint: randomized
-- name: 🇫🇷 FR [xhttp] | 45.67.215.59
+  client-fingerprint: firefox
+- name: 🇰🇿 KZ [R] | 5.180.46.49 (2)
   type: vless
-  server: 45.67.215.59
+  server: 5.180.46.49
   port: 443
-  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
+  uuid: 49bc4317-5448-4bf2-8523-47f2d1e365ef
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: nDp_HmsGvn3Qvd956JvYIK47hEVamtHDTznOgknZgW4
+    short-id: 65484b157d7fd224
+  servername: stats.vk-portal.net
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+- name: 🇳🇱 NL [xhttp] | 81.17.154.38
+  type: vless
+  server: 81.17.154.38
+  port: 443
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   skip-cert-verify: true
   network: xhttp
   encryption: none
   tls: true
-  servername: mama147.baklajann.ru
-  client-fingerprint: chrome
-- name: 🇲🇩 MD [grpc] | 188.225.38.82
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: firefox
+- name: 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
   type: vless
-  server: 188.225.38.82
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   skip-cert-verify: true
-  network: grpc
+  network: xhttp
   encryption: none
   tls: true
-  servername: origin.dgmasterai.org
-  client-fingerprint: random
-  grpc-opts:
-    grpc-service-name: rpc.v2.ObjectService
-- name: 🇲🇩 MD [grpc] | 188.225.44.208
-  type: vless
-  server: 188.225.44.208
-  port: 443
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  udp: true
-  skip-cert-verify: true
-  network: grpc
-  encryption: none
-  tls: true
-  servername: origin.dgmasterai.org
-  client-fingerprint: random
-  grpc-opts:
-    grpc-service-name: rpc.v2.ObjectService
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: firefox
 - name: 🇳🇱 NL [ws] | 5.23.53.44
   type: vless
   server: 5.23.53.44
@@ -134,23 +135,11 @@ proxies:
   encryption: none
   tls: true
   servername: baza221.wba-pn.ru
-  client-fingerprint: random
+  client-fingerprint: firefox
   ws-opts:
     path: /
     headers:
       Host: baza221.wba-pn.ru
-- name: 🇹🇷 TR [xhttp] | 212.233.89.105
-  type: vless
-  server: 212.233.89.105
-  port: 443
-  uuid: ad6d0d32-04dc-4b84-8177-60bb56df2fbb
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: ad6d0d32.ferrin.uk
-  client-fingerprint: firefox
 - name: 🇳🇱 NL [ws] | baza221.wba-pn.ru
   type: vless
   server: baza221.wba-pn.ru
@@ -167,21 +156,51 @@ proxies:
     path: /
     headers:
       Host: baza221.wba-pn.ru
-- name: 🇫🇮 FI [ws] | 77.232.140.7
+- name: 🇩🇪 DE  | 213.139.208.247
   type: vless
-  server: 77.232.140.7
+  server: 213.139.208.247
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  servername: lesnoy-cherdak.duckdns.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+- name: 🇩🇪 DE [ws] | sw-api.telemetryapi.org
+  type: vless
+  server: sw-api.telemetryapi.org
+  port: 443
+  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  servername: sw-api.telemetryapi.org
+  client-fingerprint: qq
   ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
+    path: /api/v2/client/session/connect
     headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+      Host: sw-api.telemetryapi.org
+- name: 🇩🇪 DE [ws] | 185.178.208.167
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: sw-api.telemetryapi.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /api/v2/client/session/connect
+    headers:
+      Host: sw-api.telemetryapi.org
 - name: 🇯🇵 JP [ws] | 185.222.43.175
   type: vless
   server: 185.222.43.175
@@ -197,34 +216,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇫🇷 FR [ws] | 178.104.70.11
-  type: vless
-  server: 178.104.70.11
-  port: 443
-  uuid: 64726966-0000-4000-8000-740000000000
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: parsa-panel-dy55x.railway1385-2a46.workers.dev
-  ws-opts:
-    path: /fp=firefox
-    headers:
-      Host: parsa-panel-dy55x.railway1385-2a46.workers.dev
-- name: 🇩🇪 DE  | app.streamru14.net
-  type: vless
-  server: app.streamru14.net
-  port: 443
-  uuid: fa44c992-c27d-41b9-8831-2db3c7d5bacc
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  servername: app.streamru14.net
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
@@ -232,13 +223,13 @@ proxy-groups:
   - 🇰🇿 KZ [R] | 185.224.210.89
   - 🇫🇮 FI [R] | 2.27.122.255
   - 🇳🇱 NL [R] | 192.153.57.136
-  - 🇳🇱 NL [R] | 77.239.111.75
-  - 🇫🇷 FR [xhttp] | 45.67.215.59
-  - 🇲🇩 MD [grpc] | 188.225.38.82
-  - 🇲🇩 MD [grpc] | 188.225.44.208
+  - 🇰🇿 KZ [R] | 5.180.46.49
+  - 🇰🇿 KZ [R] | 5.180.46.49 (2)
+  - 🇳🇱 NL [xhttp] | 81.17.154.38
+  - 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
   - 🇳🇱 NL [ws] | 5.23.53.44
-  - 🇹🇷 TR [xhttp] | 212.233.89.105
   - 🇳🇱 NL [ws] | baza221.wba-pn.ru
+  - 🇩🇪 DE  | 213.139.208.247
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -249,17 +240,16 @@ proxy-groups:
   - 🇰🇿 KZ [R] | 185.224.210.89
   - 🇫🇮 FI [R] | 2.27.122.255
   - 🇳🇱 NL [R] | 192.153.57.136
-  - 🇳🇱 NL [R] | 77.239.111.75
-  - 🇫🇷 FR [xhttp] | 45.67.215.59
-  - 🇲🇩 MD [grpc] | 188.225.38.82
-  - 🇲🇩 MD [grpc] | 188.225.44.208
+  - 🇰🇿 KZ [R] | 5.180.46.49
+  - 🇰🇿 KZ [R] | 5.180.46.49 (2)
+  - 🇳🇱 NL [xhttp] | 81.17.154.38
+  - 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
   - 🇳🇱 NL [ws] | 5.23.53.44
-  - 🇹🇷 TR [xhttp] | 212.233.89.105
   - 🇳🇱 NL [ws] | baza221.wba-pn.ru
-  - 🇫🇮 FI [ws] | 77.232.140.7
+  - 🇩🇪 DE  | 213.139.208.247
+  - 🇩🇪 DE [ws] | sw-api.telemetryapi.org
+  - 🇩🇪 DE [ws] | 185.178.208.167
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇫🇷 FR [ws] | 178.104.70.11
-  - 🇩🇪 DE  | app.streamru14.net
 - name: 🎯 Direct
   type: select
   proxies:
