@@ -36,38 +36,34 @@ proxies:
     short-id: '31'
   servername: google.com
   client-fingerprint: chrome
-- name: 🇳🇱 NL [R] | 80.74.24.31
+- name: 🇩🇪 DE [grpc] | 37.9.4.138
   type: vless
-  server: 80.74.24.31
+  server: 37.9.4.138
   port: 443
-  uuid: ea3aea03-9b34-4e4f-b65a-c6845db78b46
+  uuid: 0b3f63ee-c1ba-4832-96b8-92a526c53bb5
   udp: true
   skip-cert-verify: true
-  network: tcp
+  network: grpc
   encryption: none
   tls: true
-  reality-opts:
-    public-key: 6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do
-    short-id: 3c6fc84d
-  servername: stats.vk-portal.net
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-- name: 🇰🇿 KZ [R] | 147.45.172.19
+  servername: png.createsomepictures.online
+  client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇩🇪 DE [grpc] | copperleaf.gerqix.online
   type: vless
-  server: 147.45.172.19
+  server: copperleaf.gerqix.online
   port: 443
-  uuid: ea3aea03-9b34-4e4f-b65a-c6845db78b46
+  uuid: 6b45f166-225a-4b96-8d6b-a33fcabfb54f
   udp: true
   skip-cert-verify: true
-  network: tcp
+  network: grpc
   encryption: none
   tls: true
-  reality-opts:
-    public-key: 6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do
-    short-id: 3c6fc84d
-  servername: stats.vk-portal.net
-  flow: xtls-rprx-vision
+  servername: copperleaf.gerqix.online
   client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: glush.de4.v1
 - name: 🇺🇸 US [ws] | 95.129.236.149
   type: vless
   server: 95.129.236.149
@@ -79,11 +75,118 @@ proxies:
   encryption: none
   tls: true
   servername: d.nehtar.ru
-  client-fingerprint: chrome
+  client-fingerprint: qq
   ws-opts:
     path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
     headers:
       Host: d.nehtar.ru
+- name: 🇩🇪 DE [ws] | folio198.illustrates.help
+  type: vless
+  server: folio198.illustrates.help
+  port: 443
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: folio198.illustrates.help
+  client-fingerprint: qq
+  ws-opts:
+    path: /api/editions/f198-de
+    headers:
+      Host: folio198.illustrates.help
+- name: 🇬🇧 GB [ws] | cedar74.washing.help
+  type: vless
+  server: cedar74.washing.help
+  port: 443
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: cedar74.washing.help
+  client-fingerprint: firefox
+  ws-opts:
+    path: /api/wash/v74-gb
+    headers:
+      Host: cedar74.washing.help
+- name: 🇩🇪 DE [ws] | 91.215.43.114
+  type: vless
+  server: 91.215.43.114
+  port: 443
+  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: uplink.session.stream-stars.org
+  client-fingerprint: firefox
+  ws-opts:
+    path: /api/v4/media/stream/620b926127
+    headers:
+      Host: uplink.session.stream-stars.org
+- name: 🇩🇪 DE [ws] | notes128.gazette.help
+  type: vless
+  server: notes128.gazette.help
+  port: 443
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: chrome
+  ws-opts:
+    path: /api/notes/v128-de
+    headers:
+      Host: notes128.gazette.help
+- name: 🇩🇪 DE [ws] | 94.247.142.1
+  type: vless
+  server: 94.247.142.1
+  port: 443
+  uuid: 528dbfe8-d8bc-4fc6-b043-7f8997cffbfe
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
+  client-fingerprint: firefox
+  ws-opts:
+    headers:
+      Host: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
+- name: 🇫🇮 FI [ws] | 77.232.140.7
+  type: vless
+  server: 77.232.140.7
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929f
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇵🇱 PL  | 37.139.32.36
+  type: vless
+  server: 37.139.32.36
+  port: 443
+  uuid: 1d9ca6ef-1cbd-4024-92ae-8aee194cd88e
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  servername: pl1.zipmarine.pro
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
 - name: 🇯🇵 JP [ws] | 185.222.43.175
   type: vless
   server: 185.222.43.175
@@ -99,6 +202,22 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- name: 🇩🇪 DE [ws] | 185.178.208.167
+  type: vless
+  server: 185.178.208.167
+  port: 443
+  uuid: 5eb30450-564d-47fe-93ed-e3a7db85ef68
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: de.questlobby.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /flow/
+    headers:
+      Host: de.questlobby.com
 - name: 🇵🇱 PL [ws] | 185.178.208.140
   type: vless
   server: 185.178.208.140
@@ -115,9 +234,38 @@ proxies:
     path: /api/v2/client/session/connect
     headers:
       Host: cubeland.top
-- name: 🇹🇷 TR [ws] | 188.225.32.208
+- name: 🇩🇪 DE [ws] | 185.178.208.167 (2)
   type: vless
-  server: 188.225.32.208
+  server: 185.178.208.167
+  port: 443
+  uuid: f47b9a05-6332-4d86-83f1-448b38319eb0
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: de.questlobby.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /flow/
+    headers:
+      Host: de.questlobby.com
+- name: 🇩🇪 DE [ws] | de.questlobby.com
+  type: vless
+  server: de.questlobby.com
+  port: 443
+  uuid: f47b9a05-6332-4d86-83f1-448b38319eb0
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  client-fingerprint: firefox
+  ws-opts:
+    path: /flow/
+- name: 🇳🇱 NL [ws] | 185.86.147.158
+  type: vless
+  server: 185.86.147.158
   port: 443
   uuid: c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e
   udp: true
@@ -125,54 +273,26 @@ proxies:
   network: ws
   encryption: none
   tls: true
-  servername: vedomost.rerowros.ru
+  servername: portal.rerowros.ru
   client-fingerprint: firefox
   ws-opts:
-    path: /articles/live
+    path: /rgws?x=varris2
     headers:
-      Host: vedomost.rerowros.ru
-- name: 🇩🇪 DE  | 85.193.89.83
-  type: vless
-  server: 85.193.89.83
-  port: 443
-  uuid: 5ddab364-9a35-4041-9c3f-2cb577a2778f
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  servername: de3.zipmarine.pro
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-- name: 🇦🇹 AT [ws] | 78.159.245.208
-  type: vless
-  server: 78.159.245.208
-  port: 443
-  uuid: db43114f-f1c9-4f14-800f-720fff983f30
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: msk-at.avara.fit
-  client-fingerprint: firefox
-  ws-opts:
-    path: /api/v1/stream/telemetry
-    headers:
-      Host: msk-at.avara.fit
+      Host: portal.rerowros.ru
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇰🇿 KZ [R] | 185.224.210.89
-  - 🇳🇱 NL [R] | 80.74.24.31
-  - 🇰🇿 KZ [R] | 147.45.172.19
+  - 🇩🇪 DE [grpc] | 37.9.4.138
+  - 🇩🇪 DE [grpc] | copperleaf.gerqix.online
   - 🇺🇸 US [ws] | 95.129.236.149
-  - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇵🇱 PL [ws] | 185.178.208.140
-  - 🇹🇷 TR [ws] | 188.225.32.208
-  - 🇩🇪 DE  | 85.193.89.83
-  - 🇦🇹 AT [ws] | 78.159.245.208
+  - 🇩🇪 DE [ws] | folio198.illustrates.help
+  - 🇬🇧 GB [ws] | cedar74.washing.help
+  - 🇩🇪 DE [ws] | 91.215.43.114
+  - 🇩🇪 DE [ws] | notes128.gazette.help
+  - 🇩🇪 DE [ws] | 94.247.142.1
+  - 🇫🇮 FI [ws] | 77.232.140.7
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -181,14 +301,22 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇰🇿 KZ [R] | 185.224.210.89
-  - 🇳🇱 NL [R] | 80.74.24.31
-  - 🇰🇿 KZ [R] | 147.45.172.19
+  - 🇩🇪 DE [grpc] | 37.9.4.138
+  - 🇩🇪 DE [grpc] | copperleaf.gerqix.online
   - 🇺🇸 US [ws] | 95.129.236.149
+  - 🇩🇪 DE [ws] | folio198.illustrates.help
+  - 🇬🇧 GB [ws] | cedar74.washing.help
+  - 🇩🇪 DE [ws] | 91.215.43.114
+  - 🇩🇪 DE [ws] | notes128.gazette.help
+  - 🇩🇪 DE [ws] | 94.247.142.1
+  - 🇫🇮 FI [ws] | 77.232.140.7
+  - 🇵🇱 PL  | 37.139.32.36
   - 🇯🇵 JP [ws] | 185.222.43.175
+  - 🇩🇪 DE [ws] | 185.178.208.167
   - 🇵🇱 PL [ws] | 185.178.208.140
-  - 🇹🇷 TR [ws] | 188.225.32.208
-  - 🇩🇪 DE  | 85.193.89.83
-  - 🇦🇹 AT [ws] | 78.159.245.208
+  - 🇩🇪 DE [ws] | 185.178.208.167 (2)
+  - 🇩🇪 DE [ws] | de.questlobby.com
+  - 🇳🇱 NL [ws] | 185.86.147.158
 - name: 🎯 Direct
   type: select
   proxies:
