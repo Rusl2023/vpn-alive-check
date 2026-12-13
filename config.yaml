@@ -36,59 +36,46 @@ proxies:
     short-id: '31'
   servername: google.com
   client-fingerprint: chrome
-- name: 🇫🇷 FR [xhttp] | 178.170.177.238
+- name: 🇧🇬 BG [xhttp] | 78.159.246.34
   type: vless
-  server: 178.170.177.238
+  server: 78.159.246.34
   port: 443
-  uuid: f74514f6-6e00-4952-8e31-b6a619f1900f
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
   skip-cert-verify: true
   network: xhttp
   encryption: none
   tls: true
-  servername: mama542.baklajann.ru
-  client-fingerprint: qq
-- name: 🇫🇷 FR [xhttp] | 178.170.177.61
-  type: vless
-  server: 178.170.177.61
-  port: 443
-  uuid: f74514f6-6e00-4952-8e31-b6a619f1900f
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: 51.baklajann.ru
-  client-fingerprint: chrome
-- name: 🇩🇪 DE [grpc] | copperleaf.gerqix.online
-  type: vless
-  server: copperleaf.gerqix.online
-  port: 443
-  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
-  udp: true
-  skip-cert-verify: true
-  network: grpc
-  encryption: none
-  tls: true
-  servername: copperleaf.gerqix.online
+  servername: hotgrain.com
   client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: glush.de4.v1
-- name: 🇯🇵 JP [ws] | 185.222.43.175
+- name: 🇧🇬 BG [xhttp] | wqybut3g.edgecdn.pro
   type: vless
-  server: 185.222.43.175
+  server: wqybut3g.edgecdn.pro
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: hotgrain.com
+  client-fingerprint: firefox
+- name: 🇩🇪 DE [ws] | journal14.pocketfern.top
+  type: vless
+  server: journal14.pocketfern.top
+  port: 443
+  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: jp3.yohototo.top
+  servername: journal14.pocketfern.top
+  client-fingerprint: chrome
   ws-opts:
-    path: /tyxyws
+    path: /api/editions/j14-de
     headers:
-      Host: jp3.yohototo.top
+      Host: journal14.pocketfern.top
 - name: 🇩🇪 DE [ws] | mskmmg.dynv6.net
   type: vless
   server: mskmmg.dynv6.net
@@ -105,33 +92,31 @@ proxies:
     path: /ws-msk-de
     headers:
       Host: mskmmg.dynv6.net
-- name: 🇳🇱 NL [ws] | 185.86.147.158
+- name: 🇯🇵 JP [ws] | 185.222.43.175
   type: vless
-  server: 185.86.147.158
+  server: 185.222.43.175
   port: 443
-  uuid: c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: portal.rerowros.ru
-  client-fingerprint: chrome
+  servername: jp3.yohototo.top
   ws-opts:
-    path: /rgws?x=varris2
+    path: /tyxyws
     headers:
-      Host: portal.rerowros.ru
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇰🇿 KZ [R] | 185.224.210.89
-  - 🇫🇷 FR [xhttp] | 178.170.177.238
-  - 🇫🇷 FR [xhttp] | 178.170.177.61
-  - 🇩🇪 DE [grpc] | copperleaf.gerqix.online
-  - 🇯🇵 JP [ws] | 185.222.43.175
+  - 🇧🇬 BG [xhttp] | 78.159.246.34
+  - 🇧🇬 BG [xhttp] | wqybut3g.edgecdn.pro
+  - 🇩🇪 DE [ws] | journal14.pocketfern.top
   - 🇩🇪 DE [ws] | mskmmg.dynv6.net
-  - 🇳🇱 NL [ws] | 185.86.147.158
+  - 🇯🇵 JP [ws] | 185.222.43.175
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -140,12 +125,11 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇰🇿 KZ [R] | 185.224.210.89
-  - 🇫🇷 FR [xhttp] | 178.170.177.238
-  - 🇫🇷 FR [xhttp] | 178.170.177.61
-  - 🇩🇪 DE [grpc] | copperleaf.gerqix.online
-  - 🇯🇵 JP [ws] | 185.222.43.175
+  - 🇧🇬 BG [xhttp] | 78.159.246.34
+  - 🇧🇬 BG [xhttp] | wqybut3g.edgecdn.pro
+  - 🇩🇪 DE [ws] | journal14.pocketfern.top
   - 🇩🇪 DE [ws] | mskmmg.dynv6.net
-  - 🇳🇱 NL [ws] | 185.86.147.158
+  - 🇯🇵 JP [ws] | 185.222.43.175
 - name: 🎯 Direct
   type: select
   proxies:
