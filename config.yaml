@@ -21,9 +21,53 @@ dns:
   - tls://8.8.8.8
   - tls://1.1.1.1
 proxies:
-- name: 🇳🇱 NL [xhttp] | 72.56.245.92
+- name: 🇺🇸 US [R] | 23.238.110.6
   type: vless
-  server: 72.56.245.92
+  server: 23.238.110.6
+  port: 443
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+  servername: apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+- name: 🇩🇪 DE [grpc] | 5.129.253.99
+  type: vless
+  server: 5.129.253.99
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  udp: true
+  skip-cert-verify: true
+  network: grpc
+  encryption: none
+  tls: true
+  servername: rookery.moltex.click
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: glush.de3.v1
+- name: 🇩🇪 DE [grpc] | vellum.filnex.baby
+  type: vless
+  server: vellum.filnex.baby
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  udp: true
+  skip-cert-verify: true
+  network: grpc
+  encryption: none
+  tls: true
+  servername: rookery.moltex.click
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: glush.de3.v1
+- name: 🇳🇱 NL [xhttp] | 109.196.102.70
+  type: vless
+  server: 109.196.102.70
   port: 443
   uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
@@ -32,7 +76,7 @@ proxies:
   encryption: none
   tls: true
   servername: ru-nltw1.wemakecode.ru
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
   type: vless
   server: ru-nltw1.wemakecode.ru
@@ -45,70 +89,19 @@ proxies:
   tls: true
   servername: ru-nltw1.wemakecode.ru
   client-fingerprint: firefox
-- name: 🇫🇮 FI [ws] | 103.74.93.52
+- name: 🇰🇿 KZ  | 213.171.31.35
   type: vless
-  server: 103.74.93.52
+  server: 213.171.31.35
   port: 443
-  uuid: 9d0e275e-d1b5-4c71-98e6-b331213504de
+  uuid: c01bf2a1-1c00-469a-8ee2-7aa3c65247a2
   udp: true
   skip-cert-verify: true
-  network: ws
+  network: tcp
   encryption: none
   tls: true
-  servername: stone52.copperkiln.top
+  servername: kz.greatecloud.com
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
-  ws-opts:
-    path: /api/stone/s52-fi
-    headers:
-      Host: stone52.copperkiln.top
-- name: 🇩🇪 DE [ws] | 146.185.242.74
-  type: vless
-  server: 146.185.242.74
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: cedar74.tidecanvas.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /api/wash/v74-de
-    headers:
-      Host: cedar74.tidecanvas.top
-- name: 🇳🇱 NL [ws] | 72.56.246.220
-  type: vless
-  server: 72.56.246.220
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: elm220.copperkiln.top
-  client-fingerprint: firefox
-  ws-opts:
-    path: /api/elm/e220-nl
-    headers:
-      Host: elm220.copperkiln.top
-- name: 🇫🇮 FI [ws] | 37.139.40.128
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: notes128.gazette.help
-  client-fingerprint: firefox
-  ws-opts:
-    path: /api/notes/v128-fi
-    headers:
-      Host: notes128.gazette.help
 - name: 🇫🇮 FI [ws] | notes128.gazette.help
   type: vless
   server: notes128.gazette.help
@@ -125,25 +118,41 @@ proxies:
     path: /api/notes/v128-fi
     headers:
       Host: notes128.gazette.help
-- name: 🇫🇮 FI [ws] | 89.208.197.185
+- name: 🇳🇱 NL [ws] | 95.129.236.171
   type: vless
-  server: 89.208.197.185
+  server: 95.129.236.171
   port: 443
-  uuid: 950fd4e4-b7ca-490a-83e6-60d136b5d816
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: maple185.aldercraft.top
+  servername: gateway.console.pc-club.app
   client-fingerprint: firefox
   ws-opts:
-    path: /api/maple/m185-fi
+    path: /gateway/v1/ws/b038b793ebe4ef7320568c1fd590fd31
     headers:
-      Host: maple185.aldercraft.top
-- name: 🇳🇱 NL [ws] | elm220.copperkiln.top
+      Host: gateway.console.pc-club.app
+- name: 🇩🇪 DE [ws] | 95.129.236.54
   type: vless
-  server: elm220.copperkiln.top
+  server: 95.129.236.54
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: lk.nehtar.online
+  client-fingerprint: firefox
+  ws-opts:
+    path: '%2Fgateway%2Fv1%2Fws%2F664a6330e44c11cef47aba817f840caa'
+    headers:
+      Host: lk.nehtar.online
+- name: 🇩🇪 DE [ws] | 146.185.242.74
+  type: vless
+  server: 146.185.242.74
   port: 443
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
@@ -151,12 +160,57 @@ proxies:
   network: ws
   encryption: none
   tls: true
-  servername: elm220.copperkiln.top
+  servername: cedar74.tidecanvas.top
   client-fingerprint: firefox
   ws-opts:
-    path: /api/elm/e220-nl
+    path: /api/wash/v74-de
     headers:
-      Host: elm220.copperkiln.top
+      Host: cedar74.tidecanvas.top
+- name: 🇫🇮 FI [ws] | 37.139.40.128
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: firefox
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇩🇪 DE [ws] | 37.139.40.128
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: firefox
+  ws-opts:
+    path: /api/notes/v128-de
+    headers:
+      Host: notes128.gazette.help
+- name: 🇳🇱 NL  | entry17.hagrid-connected.com
+  type: vless
+  server: entry17.hagrid-connected.com
+  port: 443
+  uuid: 5ae2784f-faf8-2136-aadb-fce8f0a94f2a
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  servername: entry17.hagrid-connected.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
 - name: 🇩🇪 DE [ws] | cedar74.tidecanvas.top
   type: vless
   server: cedar74.tidecanvas.top
@@ -168,11 +222,24 @@ proxies:
   encryption: none
   tls: true
   servername: cedar74.tidecanvas.top
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   ws-opts:
     path: /api/wash/v74-de
     headers:
       Host: cedar74.tidecanvas.top
+- name: 🇵🇱 PL  | entry17.hagrid-connected.com
+  type: vless
+  server: entry17.hagrid-connected.com
+  port: 443
+  uuid: 5ae2784f-faf8-2139-aadb-fce8f0a94f2a
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  servername: entry17.hagrid-connected.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
 - name: 🇯🇵 JP [ws] | 185.222.43.175
   type: vless
   server: 185.222.43.175
@@ -188,20 +255,52 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- name: 🇳🇱 NL [ws] | 185.178.208.140
+  type: vless
+  server: 185.178.208.140
+  port: 443
+  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: cubeland.top
+  client-fingerprint: firefox
+  ws-opts:
+    path: /api/v2/client/session/connect
+    headers:
+      Host: cubeland.top
+- name: 🇰🇿 KZ [ws] | plugintile.videostockmarket.org
+  type: vless
+  server: plugintile.videostockmarket.org
+  port: 443
+  uuid: 4c5e299c-0431-0002-ba46-a54dd287c998
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: plugintile.videostockmarket.org
+  client-fingerprint: firefox
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: plugintile.videostockmarket.org
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
-  - 🇳🇱 NL [xhttp] | 72.56.245.92
+  - 🇺🇸 US [R] | 23.238.110.6
+  - 🇩🇪 DE [grpc] | 5.129.253.99
+  - 🇩🇪 DE [grpc] | vellum.filnex.baby
+  - 🇳🇱 NL [xhttp] | 109.196.102.70
   - 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
-  - 🇫🇮 FI [ws] | 103.74.93.52
-  - 🇩🇪 DE [ws] | 146.185.242.74
-  - 🇳🇱 NL [ws] | 72.56.246.220
-  - 🇫🇮 FI [ws] | 37.139.40.128
+  - 🇰🇿 KZ  | 213.171.31.35
   - 🇫🇮 FI [ws] | notes128.gazette.help
-  - 🇫🇮 FI [ws] | 89.208.197.185
-  - 🇳🇱 NL [ws] | elm220.copperkiln.top
-  - 🇩🇪 DE [ws] | cedar74.tidecanvas.top
+  - 🇳🇱 NL [ws] | 95.129.236.171
+  - 🇩🇪 DE [ws] | 95.129.236.54
+  - 🇩🇪 DE [ws] | 146.185.242.74
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -209,17 +308,24 @@ proxy-groups:
   type: select
   proxies:
   - 🚀 Auto
-  - 🇳🇱 NL [xhttp] | 72.56.245.92
+  - 🇺🇸 US [R] | 23.238.110.6
+  - 🇩🇪 DE [grpc] | 5.129.253.99
+  - 🇩🇪 DE [grpc] | vellum.filnex.baby
+  - 🇳🇱 NL [xhttp] | 109.196.102.70
   - 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
-  - 🇫🇮 FI [ws] | 103.74.93.52
-  - 🇩🇪 DE [ws] | 146.185.242.74
-  - 🇳🇱 NL [ws] | 72.56.246.220
-  - 🇫🇮 FI [ws] | 37.139.40.128
+  - 🇰🇿 KZ  | 213.171.31.35
   - 🇫🇮 FI [ws] | notes128.gazette.help
-  - 🇫🇮 FI [ws] | 89.208.197.185
-  - 🇳🇱 NL [ws] | elm220.copperkiln.top
+  - 🇳🇱 NL [ws] | 95.129.236.171
+  - 🇩🇪 DE [ws] | 95.129.236.54
+  - 🇩🇪 DE [ws] | 146.185.242.74
+  - 🇫🇮 FI [ws] | 37.139.40.128
+  - 🇩🇪 DE [ws] | 37.139.40.128
+  - 🇳🇱 NL  | entry17.hagrid-connected.com
   - 🇩🇪 DE [ws] | cedar74.tidecanvas.top
+  - 🇵🇱 PL  | entry17.hagrid-connected.com
   - 🇯🇵 JP [ws] | 185.222.43.175
+  - 🇳🇱 NL [ws] | 185.178.208.140
+  - 🇰🇿 KZ [ws] | plugintile.videostockmarket.org
 - name: 🎯 Direct
   type: select
   proxies:
