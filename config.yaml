@@ -37,21 +37,6 @@ proxies:
   servername: apple.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-- name: 🇳🇱 NL [R] | 138.16.160.132
-  type: vless
-  server: 138.16.160.132
-  port: 443
-  uuid: Fluffy_VPN-IrUwcGXw
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  servername: ya.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
 - name: 🇳🇱 NL [xhttp] | 109.196.102.70
   type: vless
   server: 109.196.102.70
@@ -76,101 +61,19 @@ proxies:
   tls: true
   servername: ru-nltw1.wemakecode.ru
   client-fingerprint: firefox
-- name: 🇩🇪 DE [ws] | 146.185.242.74
+- name: 🇳🇱 NL  | entry17.hagrid-connected.com
   type: vless
-  server: 146.185.242.74
+  server: entry17.hagrid-connected.com
   port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  uuid: 5ae2784f-faf8-2136-aadb-fce8f0a94f2a
   udp: true
   skip-cert-verify: true
-  network: ws
+  network: tcp
   encryption: none
   tls: true
-  servername: cedar74.tidecanvas.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /api/wash/v74-de
-    headers:
-      Host: cedar74.tidecanvas.top
-- name: 🇫🇮 FI [ws] | 37.139.40.128
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: notes128.gazette.help
+  servername: entry17.hagrid-connected.com
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
-  ws-opts:
-    path: /api/notes/v128-fi
-    headers:
-      Host: notes128.gazette.help
-- name: 🇩🇪 DE [ws] | 37.139.40.128
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: notes128.gazette.help
-  client-fingerprint: firefox
-  ws-opts:
-    path: /api/notes/v128-de
-    headers:
-      Host: notes128.gazette.help
-- name: 🇩🇪 DE [ws] | cedar74.tidecanvas.top
-  type: vless
-  server: cedar74.tidecanvas.top
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: cedar74.tidecanvas.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /api/wash/v74-de
-    headers:
-      Host: cedar74.tidecanvas.top
-- name: 🇳🇱 NL [ws] | 185.86.147.158
-  type: vless
-  server: 185.86.147.158
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: volga-snabservice.ru
-  client-fingerprint: firefox
-  ws-opts:
-    path: /ws?x=w-ysyghu
-    headers:
-      Host: volga-snabservice.ru
-- name: 🇯🇵 JP [ws] | 185.222.43.175
-  type: vless
-  server: 185.222.43.175
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - name: 🇵🇱 PL [ws] | 45.9.24.170
   type: vless
   server: 45.9.24.170
@@ -187,36 +90,111 @@ proxies:
     path: /useraction/metrics/7d59a48ab1bc/
     headers:
       Host: 45.9.24.170
-- name: 🇩🇪 DE [ws] | de1g.klen.team
+- name: 🇩🇪 DE [ws] | 37.139.40.128
   type: vless
-  server: de1g.klen.team
+  server: 37.139.40.128
   port: 443
-  uuid: 2ddcac5c-b95b-43fb-b378-beb5e7897cca
+  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: de1g.klen.team
+  servername: notes128.gazette.help
   client-fingerprint: firefox
   ws-opts:
-    path: /static/media/GMACzRPz8XD9zd9q8Q8.bin
+    path: /api/notes/v128-de
     headers:
-      Host: de1g.klen.team
+      Host: notes128.gazette.help
+- name: 🇫🇮 FI [ws] | 37.139.40.128
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: qq
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇯🇵 JP [ws] | 185.222.43.175
+  type: vless
+  server: 185.222.43.175
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇫🇮 FI [ws] | 77.232.140.7
+  type: vless
+  server: 77.232.140.7
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929f
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇳🇱 NL [ws] | 185.86.147.158
+  type: vless
+  server: 185.86.147.158
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: volga-snabservice.ru
+  client-fingerprint: firefox
+  ws-opts:
+    path: /ws?x=w-ysyghu
+    headers:
+      Host: volga-snabservice.ru
+- name: 🇵🇱 PL  | entry17.hagrid-connected.com
+  type: vless
+  server: entry17.hagrid-connected.com
+  port: 443
+  uuid: 5ae2784f-faf8-2139-aadb-fce8f0a94f2a
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  servername: entry17.hagrid-connected.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇳🇱 NL [R] | 138.16.160.132
   - 🇳🇱 NL [xhttp] | 109.196.102.70
   - 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
-  - 🇩🇪 DE [ws] | 146.185.242.74
-  - 🇫🇮 FI [ws] | 37.139.40.128
+  - 🇳🇱 NL  | entry17.hagrid-connected.com
+  - 🇵🇱 PL [ws] | 45.9.24.170
   - 🇩🇪 DE [ws] | 37.139.40.128
-  - 🇩🇪 DE [ws] | cedar74.tidecanvas.top
-  - 🇳🇱 NL [ws] | 185.86.147.158
+  - 🇫🇮 FI [ws] | 37.139.40.128
   - 🇯🇵 JP [ws] | 185.222.43.175
+  - 🇫🇮 FI [ws] | 77.232.140.7
+  - 🇳🇱 NL [ws] | 185.86.147.158
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -225,17 +203,16 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇳🇱 NL [R] | 138.16.160.132
   - 🇳🇱 NL [xhttp] | 109.196.102.70
   - 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
-  - 🇩🇪 DE [ws] | 146.185.242.74
-  - 🇫🇮 FI [ws] | 37.139.40.128
-  - 🇩🇪 DE [ws] | 37.139.40.128
-  - 🇩🇪 DE [ws] | cedar74.tidecanvas.top
-  - 🇳🇱 NL [ws] | 185.86.147.158
-  - 🇯🇵 JP [ws] | 185.222.43.175
+  - 🇳🇱 NL  | entry17.hagrid-connected.com
   - 🇵🇱 PL [ws] | 45.9.24.170
-  - 🇩🇪 DE [ws] | de1g.klen.team
+  - 🇩🇪 DE [ws] | 37.139.40.128
+  - 🇫🇮 FI [ws] | 37.139.40.128
+  - 🇯🇵 JP [ws] | 185.222.43.175
+  - 🇫🇮 FI [ws] | 77.232.140.7
+  - 🇳🇱 NL [ws] | 185.86.147.158
+  - 🇵🇱 PL  | entry17.hagrid-connected.com
 - name: 🎯 Direct
   type: select
   proxies:
