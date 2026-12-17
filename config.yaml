@@ -37,6 +37,18 @@ proxies:
   servername: apple.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
+- name: 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
+  type: vless
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: qq
 - name: 🇳🇱 NL [xhttp] | 109.196.102.70
   type: vless
   server: 109.196.102.70
@@ -49,17 +61,80 @@ proxies:
   tls: true
   servername: ru-nltw1.wemakecode.ru
   client-fingerprint: firefox
-- name: 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
+- name: 🇫🇮 FI [ws] | 37.139.40.128
   type: vless
-  server: ru-nltw1.wemakecode.ru
+  server: 37.139.40.128
   port: 443
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
   skip-cert-verify: true
-  network: xhttp
+  network: ws
   encryption: none
   tls: true
-  servername: ru-nltw1.wemakecode.ru
+  servername: notes128.gazette.help
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇯🇵 JP [ws] | 185.222.43.175
+  type: vless
+  server: 185.222.43.175
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇳🇱 NL [ws] | 185.86.147.158
+  type: vless
+  server: 185.86.147.158
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: volga-snabservice.ru
+  client-fingerprint: firefox
+  ws-opts:
+    path: /ws?x=w-ysyghu
+    headers:
+      Host: volga-snabservice.ru
+- name: 🇩🇪 DE [ws] | 37.139.40.128
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: firefox
+  ws-opts:
+    path: /api/notes/v128-de
+    headers:
+      Host: notes128.gazette.help
+- name: 🇵🇱 PL  | entry17.hagrid-connected.com
+  type: vless
+  server: entry17.hagrid-connected.com
+  port: 443
+  uuid: 5ae2784f-faf8-2139-aadb-fce8f0a94f2a
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  servername: entry17.hagrid-connected.com
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
 - name: 🇳🇱 NL  | entry17.hagrid-connected.com
   type: vless
@@ -90,111 +165,20 @@ proxies:
     path: /useraction/metrics/7d59a48ab1bc/
     headers:
       Host: 45.9.24.170
-- name: 🇩🇪 DE [ws] | 37.139.40.128
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: notes128.gazette.help
-  client-fingerprint: firefox
-  ws-opts:
-    path: /api/notes/v128-de
-    headers:
-      Host: notes128.gazette.help
-- name: 🇫🇮 FI [ws] | 37.139.40.128
-  type: vless
-  server: 37.139.40.128
-  port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: notes128.gazette.help
-  client-fingerprint: qq
-  ws-opts:
-    path: /api/notes/v128-fi
-    headers:
-      Host: notes128.gazette.help
-- name: 🇯🇵 JP [ws] | 185.222.43.175
-  type: vless
-  server: 185.222.43.175
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇫🇮 FI [ws] | 77.232.140.7
-  type: vless
-  server: 77.232.140.7
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
-- name: 🇳🇱 NL [ws] | 185.86.147.158
-  type: vless
-  server: 185.86.147.158
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: volga-snabservice.ru
-  client-fingerprint: firefox
-  ws-opts:
-    path: /ws?x=w-ysyghu
-    headers:
-      Host: volga-snabservice.ru
-- name: 🇵🇱 PL  | entry17.hagrid-connected.com
-  type: vless
-  server: entry17.hagrid-connected.com
-  port: 443
-  uuid: 5ae2784f-faf8-2139-aadb-fce8f0a94f2a
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  servername: entry17.hagrid-connected.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇳🇱 NL [xhttp] | 109.196.102.70
   - 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
-  - 🇳🇱 NL  | entry17.hagrid-connected.com
-  - 🇵🇱 PL [ws] | 45.9.24.170
-  - 🇩🇪 DE [ws] | 37.139.40.128
+  - 🇳🇱 NL [xhttp] | 109.196.102.70
   - 🇫🇮 FI [ws] | 37.139.40.128
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇫🇮 FI [ws] | 77.232.140.7
   - 🇳🇱 NL [ws] | 185.86.147.158
+  - 🇩🇪 DE [ws] | 37.139.40.128
+  - 🇵🇱 PL  | entry17.hagrid-connected.com
+  - 🇳🇱 NL  | entry17.hagrid-connected.com
+  - 🇵🇱 PL [ws] | 45.9.24.170
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -203,16 +187,15 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇳🇱 NL [xhttp] | 109.196.102.70
   - 🇳🇱 NL [xhttp] | ru-nltw1.wemakecode.ru
-  - 🇳🇱 NL  | entry17.hagrid-connected.com
-  - 🇵🇱 PL [ws] | 45.9.24.170
-  - 🇩🇪 DE [ws] | 37.139.40.128
+  - 🇳🇱 NL [xhttp] | 109.196.102.70
   - 🇫🇮 FI [ws] | 37.139.40.128
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇫🇮 FI [ws] | 77.232.140.7
   - 🇳🇱 NL [ws] | 185.86.147.158
+  - 🇩🇪 DE [ws] | 37.139.40.128
   - 🇵🇱 PL  | entry17.hagrid-connected.com
+  - 🇳🇱 NL  | entry17.hagrid-connected.com
+  - 🇵🇱 PL [ws] | 45.9.24.170
 - name: 🎯 Direct
   type: select
   proxies:
