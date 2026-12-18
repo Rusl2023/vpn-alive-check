@@ -36,6 +36,18 @@ proxies:
     short-id: b53f8b8c
   servername: apple.com
   flow: xtls-rprx-vision
+  client-fingerprint: chrome
+- name: 🇧🇬 BG [xhttp] | slimelk.com
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: dearsail.com
   client-fingerprint: firefox
 - name: 🇧🇬 BG [xhttp] | 185.86.145.118
   type: vless
@@ -49,34 +61,6 @@ proxies:
   tls: true
   servername: dearsail.com
   client-fingerprint: firefox
-- name: 🇧🇬 BG [xhttp] | slimelk.com
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: firefox
-- name: 🇫🇮 FI [ws] | 77.232.140.7
-  type: vless
-  server: 77.232.140.7
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929ffp=chrome
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
 - name: 🇯🇵 JP [ws] | 185.222.43.175
   type: vless
   server: 185.222.43.175
@@ -92,22 +76,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇪🇸 ES [ws] | 194.154.28.227
-  type: vless
-  server: 194.154.28.227
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: vp58.cc.cd
-  client-fingerprint: chrome
-  ws-opts:
-    path: /TelegramU0001F1E8U0001F1F3+@VPNine1fp=chromefp=chrome
-    headers:
-      Host: vp58.cc.cd
 - name: 🇩🇪 DE [ws] | 31.177.111.156
   type: vless
   server: 31.177.111.156
@@ -140,32 +108,16 @@ proxies:
     path: /useraction/metrics/7d59a48ab1bc/
     headers:
       Host: 45.9.24.170
-- name: 🇳🇱 NL  | 195.133.25.130
-  type: vless
-  server: 195.133.25.130
-  port: 443
-  uuid: 0c5448cb-7eb6-4085-9a63-e3f3d032f888
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  servername: m2.google-service765.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇧🇬 BG [xhttp] | 185.86.145.118
   - 🇧🇬 BG [xhttp] | slimelk.com
-  - 🇫🇮 FI [ws] | 77.232.140.7
+  - 🇧🇬 BG [xhttp] | 185.86.145.118
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇪🇸 ES [ws] | 194.154.28.227
   - 🇩🇪 DE [ws] | 31.177.111.156
   - 🇵🇱 PL [ws] | 45.9.24.170
-  - 🇳🇱 NL  | 195.133.25.130
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -174,14 +126,11 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇧🇬 BG [xhttp] | 185.86.145.118
   - 🇧🇬 BG [xhttp] | slimelk.com
-  - 🇫🇮 FI [ws] | 77.232.140.7
+  - 🇧🇬 BG [xhttp] | 185.86.145.118
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇪🇸 ES [ws] | 194.154.28.227
   - 🇩🇪 DE [ws] | 31.177.111.156
   - 🇵🇱 PL [ws] | 45.9.24.170
-  - 🇳🇱 NL  | 195.133.25.130
 - name: 🎯 Direct
   type: select
   proxies:
