@@ -36,18 +36,6 @@ proxies:
     short-id: b53f8b8c
   servername: apple.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇧🇬 BG [xhttp] | slimelk.com
-  type: vless
-  server: slimelk.com
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: dearsail.com
   client-fingerprint: firefox
 - name: 🇧🇬 BG [xhttp] | 185.86.145.118
   type: vless
@@ -60,7 +48,19 @@ proxies:
   encryption: none
   tls: true
   servername: dearsail.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇧🇬 BG [xhttp] | slimelk.com
+  type: vless
+  server: slimelk.com
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: qq
 - name: 🇯🇵 JP [ws] | 185.222.43.175
   type: vless
   server: 185.222.43.175
@@ -76,48 +76,14 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇩🇪 DE [ws] | 31.177.111.156
-  type: vless
-  server: 31.177.111.156
-  port: 443
-  uuid: 9fd5cf47-0205-47ea-944c-38194b0a5db4
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: 31.177.111.156
-  client-fingerprint: firefox
-  ws-opts:
-    path: /static/events/91b3d224a202/
-    headers:
-      Host: 31.177.111.156
-- name: 🇵🇱 PL [ws] | 45.9.24.170
-  type: vless
-  server: 45.9.24.170
-  port: 443
-  uuid: 9fd5cf47-0205-47ea-944c-38194b0a5db4
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: 45.9.24.170
-  client-fingerprint: firefox
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 45.9.24.170
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇧🇬 BG [xhttp] | slimelk.com
   - 🇧🇬 BG [xhttp] | 185.86.145.118
+  - 🇧🇬 BG [xhttp] | slimelk.com
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇩🇪 DE [ws] | 31.177.111.156
-  - 🇵🇱 PL [ws] | 45.9.24.170
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -126,11 +92,9 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇧🇬 BG [xhttp] | slimelk.com
   - 🇧🇬 BG [xhttp] | 185.86.145.118
+  - 🇧🇬 BG [xhttp] | slimelk.com
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇩🇪 DE [ws] | 31.177.111.156
-  - 🇵🇱 PL [ws] | 45.9.24.170
 - name: 🎯 Direct
   type: select
   proxies:
