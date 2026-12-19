@@ -36,38 +36,6 @@ proxies:
     short-id: b53f8b8c
   servername: apple.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇳🇱 NL [R] | 178.217.98.139
-  type: vless
-  server: 178.217.98.139
-  port: 443
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  reality-opts:
-    public-key: 1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0
-    short-id: 4aedd39bbafa2957
-  servername: dzen.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇺🇸 US [R] | 216.203.21.116
-  type: vless
-  server: 216.203.21.116
-  port: 443
-  uuid: 974a70ac-360a-40c6-b785-f9c6481b6a3a
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  reality-opts:
-    public-key: QaEaprWFwx75gnmsjbDylPx7RuyqLwJPhUIgxYy5_mQ
-    short-id: 2b2e1c9e8b2ba18c
-  servername: stats.vk-portal.net
-  flow: xtls-rprx-vision
   client-fingerprint: firefox
 - name: 🇧🇬 BG [xhttp] | 185.86.145.118
   type: vless
@@ -92,69 +60,7 @@ proxies:
   encryption: none
   tls: true
   servername: dearsail.com
-  client-fingerprint: firefox
-- name: 🇩🇪 DE [ws] | 31.177.111.156
-  type: vless
-  server: 31.177.111.156
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  client-fingerprint: chrome
-  ws-opts:
-    path: /static/events/91b3d224a202/
-    headers:
-      Host: 31.177.111.156
-- name: 🇩🇪 DE [ws] | 31.177.111.156 (2)
-  type: vless
-  server: 31.177.111.156
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: 31.177.111.156
-  client-fingerprint: firefox
-  ws-opts:
-    path: /static/events/91b3d224a202/
-    headers:
-      Host: 31.177.111.156
-- name: 🇵🇱 PL [ws] | 45.9.24.170
-  type: vless
-  server: 45.9.24.170
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  client-fingerprint: firefox
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 45.9.24.170
-- name: 🇵🇱 PL [ws] | 45.9.24.170 (2)
-  type: vless
-  server: 45.9.24.170
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: 45.9.24.170
-  client-fingerprint: chrome
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 45.9.24.170
+  client-fingerprint: qq
 - name: 🇯🇵 JP [ws] | 185.222.43.175
   type: vless
   server: 185.222.43.175
@@ -170,36 +76,31 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇪🇸 ES [ws] | 194.154.28.227
+- name: 🇩🇪 DE [ws] | 31.177.111.156
   type: vless
-  server: 194.154.28.227
+  server: 31.177.111.156
   port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: vp58.cc.cd
-  client-fingerprint: chrome
+  servername: 31.177.111.156
+  client-fingerprint: firefox
   ws-opts:
-    path: /TelegramU0001F1E8U0001F1F3+@VPNine1fp=chromefp=chrome
+    path: /static/events/91b3d224a202/
     headers:
-      Host: vp58.cc.cd
+      Host: 31.177.111.156
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇳🇱 NL [R] | 178.217.98.139
-  - 🇺🇸 US [R] | 216.203.21.116
   - 🇧🇬 BG [xhttp] | 185.86.145.118
   - 🇧🇬 BG [xhttp] | slimelk.com
-  - 🇩🇪 DE [ws] | 31.177.111.156
-  - 🇩🇪 DE [ws] | 31.177.111.156 (2)
-  - 🇵🇱 PL [ws] | 45.9.24.170
-  - 🇵🇱 PL [ws] | 45.9.24.170 (2)
   - 🇯🇵 JP [ws] | 185.222.43.175
+  - 🇩🇪 DE [ws] | 31.177.111.156
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -208,16 +109,10 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇳🇱 NL [R] | 178.217.98.139
-  - 🇺🇸 US [R] | 216.203.21.116
   - 🇧🇬 BG [xhttp] | 185.86.145.118
   - 🇧🇬 BG [xhttp] | slimelk.com
-  - 🇩🇪 DE [ws] | 31.177.111.156
-  - 🇩🇪 DE [ws] | 31.177.111.156 (2)
-  - 🇵🇱 PL [ws] | 45.9.24.170
-  - 🇵🇱 PL [ws] | 45.9.24.170 (2)
   - 🇯🇵 JP [ws] | 185.222.43.175
-  - 🇪🇸 ES [ws] | 194.154.28.227
+  - 🇩🇪 DE [ws] | 31.177.111.156
 - name: 🎯 Direct
   type: select
   proxies:
