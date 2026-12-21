@@ -37,18 +37,6 @@ proxies:
   servername: apple.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-- name: 🇧🇬 BG [xhttp] | 185.86.145.118
-  type: vless
-  server: 185.86.145.118
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  skip-cert-verify: true
-  network: xhttp
-  encryption: none
-  tls: true
-  servername: dearsail.com
-  client-fingerprint: firefox
 - name: 🇧🇬 BG [xhttp] | slimelk.com
   type: vless
   server: slimelk.com
@@ -61,6 +49,34 @@ proxies:
   tls: true
   servername: dearsail.com
   client-fingerprint: qq
+- name: 🇧🇬 BG [xhttp] | 185.86.145.118
+  type: vless
+  server: 185.86.145.118
+  port: 443
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: dearsail.com
+  client-fingerprint: chrome
+- name: 🇪🇸 ES [ws] | 194.154.28.227
+  type: vless
+  server: 194.154.28.227
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: vp58.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    path: /TelegramU0001F1E8U0001F1F3+@VPNine1fp=chromefp=chrome
+    headers:
+      Host: vp58.cc.cd
 - name: 🇩🇪 DE [ws] | 31.177.111.156
   type: vless
   server: 31.177.111.156
@@ -72,7 +88,7 @@ proxies:
   encryption: none
   tls: true
   servername: 31.177.111.156
-  client-fingerprint: firefox
+  client-fingerprint: qq
   ws-opts:
     path: /static/events/91b3d224a202/
     headers:
@@ -98,8 +114,9 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇧🇬 BG [xhttp] | 185.86.145.118
   - 🇧🇬 BG [xhttp] | slimelk.com
+  - 🇧🇬 BG [xhttp] | 185.86.145.118
+  - 🇪🇸 ES [ws] | 194.154.28.227
   - 🇩🇪 DE [ws] | 31.177.111.156
   - 🇵🇱 PL [ws] | 45.9.24.170
   url: https://www.google.com/generate_204
@@ -110,8 +127,9 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇧🇬 BG [xhttp] | 185.86.145.118
   - 🇧🇬 BG [xhttp] | slimelk.com
+  - 🇧🇬 BG [xhttp] | 185.86.145.118
+  - 🇪🇸 ES [ws] | 194.154.28.227
   - 🇩🇪 DE [ws] | 31.177.111.156
   - 🇵🇱 PL [ws] | 45.9.24.170
 - name: 🎯 Direct
