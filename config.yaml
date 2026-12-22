@@ -49,22 +49,6 @@ proxies:
   tls: true
   servername: dearsail.com
   client-fingerprint: firefox
-- name: 🇩🇪 DE [ws] | 81.163.23.130
-  type: vless
-  server: 81.163.23.130
-  port: 443
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: spb1.tffee.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /cdn/chunks/9SkueXpRPtSP
-    headers:
-      Host: spb1.tffee.com
 - name: 🇬🇧 GB [ws] | 95.129.236.212
   type: vless
   server: 95.129.236.212
@@ -81,14 +65,80 @@ proxies:
     path: /api/v4/media/session
     headers:
       Host: watch.vr.nehtar.ru
+- name: 🇩🇪 DE [ws] | 31.177.111.156
+  type: vless
+  server: 31.177.111.156
+  port: 443
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: 31.177.111.156
+  client-fingerprint: firefox
+  ws-opts:
+    path: /static/events/91b3d224a202/
+    headers:
+      Host: 31.177.111.156
+- name: 🇵🇱 PL [ws] | 45.9.24.170
+  type: vless
+  server: 45.9.24.170
+  port: 443
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: 45.9.24.170
+  client-fingerprint: firefox
+  ws-opts:
+    path: /useraction/metrics/7d59a48ab1bc/
+    headers:
+      Host: 45.9.24.170
+- name: 🇲🇽 MX [ws] | 216.238.78.167
+  type: vless
+  server: 216.238.78.167
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: v1n3.11676767.xyz
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
+- name: 🇲🇩 MD [ws] | 194.180.191.200
+  type: vless
+  server: 194.180.191.200
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: v2n5.11676767.xyz
+  client-fingerprint: chrome
+  ws-opts:
+    path: /doujin/channels/cb
+    headers:
+      Host: v2n5.11676767.xyz
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
   - 🇧🇬 BG [xhttp] | 185.86.145.118
-  - 🇩🇪 DE [ws] | 81.163.23.130
   - 🇬🇧 GB [ws] | 95.129.236.212
+  - 🇩🇪 DE [ws] | 31.177.111.156
+  - 🇵🇱 PL [ws] | 45.9.24.170
+  - 🇲🇽 MX [ws] | 216.238.78.167
+  - 🇲🇩 MD [ws] | 194.180.191.200
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -98,8 +148,11 @@ proxy-groups:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
   - 🇧🇬 BG [xhttp] | 185.86.145.118
-  - 🇩🇪 DE [ws] | 81.163.23.130
   - 🇬🇧 GB [ws] | 95.129.236.212
+  - 🇩🇪 DE [ws] | 31.177.111.156
+  - 🇵🇱 PL [ws] | 45.9.24.170
+  - 🇲🇽 MX [ws] | 216.238.78.167
+  - 🇲🇩 MD [ws] | 194.180.191.200
 - name: 🎯 Direct
   type: select
   proxies:
