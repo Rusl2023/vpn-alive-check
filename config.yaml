@@ -36,79 +36,12 @@ proxies:
     short-id: b53f8b8c
   servername: apple.com
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
-- name: 🇩🇪 DE [ws] | 31.177.111.156
-  type: vless
-  server: 31.177.111.156
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: 31.177.111.156
-  client-fingerprint: firefox
-  ws-opts:
-    path: /static/events/91b3d224a202/
-    headers:
-      Host: 31.177.111.156
-- name: 🇬🇧 GB [ws] | 95.129.236.212
-  type: vless
-  server: 95.129.236.212
-  port: 443
-  uuid: 24956f30-28e2-4f66-8969-0dbfe2a3db6d
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: watch.vr.nehtar.ru
-  client-fingerprint: qq
-  ws-opts:
-    path: /api/v4/media/session
-    headers:
-      Host: watch.vr.nehtar.ru
-- name: 🇵🇱 PL [ws] | 45.9.24.170
-  type: vless
-  server: 45.9.24.170
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: 45.9.24.170
   client-fingerprint: chrome
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 45.9.24.170
-- name: 🇵🇱 PL [ws] | 45.9.24.170 (2)
-  type: vless
-  server: 45.9.24.170
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  client-fingerprint: qq
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 45.9.24.170
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇩🇪 DE [ws] | 31.177.111.156
-  - 🇬🇧 GB [ws] | 95.129.236.212
-  - 🇵🇱 PL [ws] | 45.9.24.170
-  - 🇵🇱 PL [ws] | 45.9.24.170 (2)
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -117,10 +50,6 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇩🇪 DE [ws] | 31.177.111.156
-  - 🇬🇧 GB [ws] | 95.129.236.212
-  - 🇵🇱 PL [ws] | 45.9.24.170
-  - 🇵🇱 PL [ws] | 45.9.24.170 (2)
 - name: 🎯 Direct
   type: select
   proxies:
