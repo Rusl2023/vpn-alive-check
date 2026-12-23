@@ -36,12 +36,29 @@ proxies:
     short-id: b53f8b8c
   servername: apple.com
   flow: xtls-rprx-vision
+  client-fingerprint: firefox
+- name: 🇳🇱 NL [R] | 195.2.78.181
+  type: vless
+  server: 195.2.78.181
+  port: 443
+  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig
+    short-id: fc8ad4c8bcdf2be7
+  servername: dzen.ru
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
+  - 🇳🇱 NL [R] | 195.2.78.181
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -50,6 +67,7 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
+  - 🇳🇱 NL [R] | 195.2.78.181
 - name: 🎯 Direct
   type: select
   proxies:
