@@ -36,29 +36,63 @@ proxies:
     short-id: b53f8b8c
   servername: apple.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇩🇪 DE [R] | wifi-de.pinkworld.online
+  client-fingerprint: firefox
+- name: 🇧🇷 BR [ws] | 194.154.28.227
   type: vless
-  server: wifi-de.pinkworld.online
+  server: 194.154.28.227
   port: 443
-  uuid: eef43495-8a07-ea61-a1d1-af82ab54bcdd
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
   udp: true
   skip-cert-verify: true
-  network: tcp
+  network: ws
   encryption: none
   tls: true
-  reality-opts:
-    public-key: 8MsnbzzhOSrPRzuOZ93WoH9dpTMaMu0g5MC99eaGLTA
-    short-id: f9577fd72143e7db
-  servername: eh.vk.com
-  flow: xtls-rprx-vision
+  servername: vp58.cc.cd
   client-fingerprint: chrome
+  ws-opts:
+    path: /TelegramU0001F1E8U0001F1F3+@VPNine1fp=chromefp=chrome
+    headers:
+      Host: vp58.cc.cd
+- name: 🇩🇪 DE [ws] | 94.247.142.1
+  type: vless
+  server: 94.247.142.1
+  port: 443
+  uuid: 528dbfe8-d8bc-4fc6-b043-7f8997cffbfe
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
+- name: 🇲🇩 MD [ws] | 194.180.191.200
+  type: vless
+  server: 194.180.191.200
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: v2n5.11676767.xyz
+  client-fingerprint: chrome
+  ws-opts:
+    path: /doujin/channels/cb
+    headers:
+      Host: v2n5.11676767.xyz
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇩🇪 DE [R] | wifi-de.pinkworld.online
+  - 🇧🇷 BR [ws] | 194.154.28.227
+  - 🇩🇪 DE [ws] | 94.247.142.1
+  - 🇲🇩 MD [ws] | 194.180.191.200
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -67,7 +101,9 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇩🇪 DE [R] | wifi-de.pinkworld.online
+  - 🇧🇷 BR [ws] | 194.154.28.227
+  - 🇩🇪 DE [ws] | 94.247.142.1
+  - 🇲🇩 MD [ws] | 194.180.191.200
 - name: 🎯 Direct
   type: select
   proxies:
