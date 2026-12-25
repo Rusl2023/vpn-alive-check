@@ -36,12 +36,28 @@ proxies:
     short-id: b53f8b8c
   servername: apple.com
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇳🇱 NL [R] | 138.16.185.27
+  type: vless
+  server: 138.16.185.27
+  port: 443
+  uuid: Fluffy_VPN-31IiMnqX
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
+  servername: ya.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
+  - 🇳🇱 NL [R] | 138.16.185.27
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -50,6 +66,7 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
+  - 🇳🇱 NL [R] | 138.16.185.27
 - name: 🎯 Direct
   type: select
   proxies:
