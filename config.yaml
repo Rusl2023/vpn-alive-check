@@ -1,0 +1,60 @@
+proxies:
+  - name: "🇺🇸 US [R] | 23.238.110.6"
+    type: "vless"
+    server: 23.238.110.6
+    port: 443
+    uuid: "052ff513-0ecd-42cd-b724-190fb42c67b4"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "apple.com"
+    client-fingerprint: "chrome"
+    encryption: "none"
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: "1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs"
+      short-id: "b53f8b8c"
+
+  - name: "🇳🇱 NL [R] | 138.16.185.27"
+    type: "vless"
+    server: 138.16.185.27
+    port: 443
+    uuid: "Fluffy_VPN-31IiMnqX"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ya.ru"
+    client-fingerprint: "chrome"
+    encryption: "none"
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: "879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI"
+
+  - name: "🇳🇱 NL [R] | 195.2.78.181"
+    type: "vless"
+    server: 195.2.78.181
+    port: 443
+    uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "dzen.ru"
+    client-fingerprint: "chrome"
+    encryption: "none"
+    tls: true
+    udp: true
+    reality-opts:
+      public-key: "B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig"
+      short-id: "fc8ad4c8bcdf2be7"
+
+proxy-groups:
+  - name: "auto"
+    type: "select"
+    proxies:
+      - "🇺🇸 US [R] | 23.238.110.6"
+      - "🇳🇱 NL [R] | 138.16.185.27"
+      - "🇳🇱 NL [R] | 195.2.78.181"
+
+rules:
+  - GEOIP,RU,DIRECT
+  - DOMAIN-SUFFIX,ru,DIRECT
+  - MATCH,auto
