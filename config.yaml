@@ -52,12 +52,96 @@ proxies:
   servername: ya.ru
   flow: xtls-rprx-vision
   client-fingerprint: chrome
+- name: 🇳🇱 NL [R] | 195.2.78.181
+  type: vless
+  server: 195.2.78.181
+  port: 443
+  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig
+    short-id: fc8ad4c8bcdf2be7
+  servername: dzen.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+- name: 🇺🇸 US [ws] | 82.117.84.74
+  type: vless
+  server: 82.117.84.74
+  port: 443
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: vip.freevpn.cloudns.biz
+  client-fingerprint: firefox
+  ws-opts:
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+    headers:
+      Host: vip.freevpn.cloudns.biz
+- name: 🇭🇰 HK [ws] | 185.253.117.147
+  type: vless
+  server: 185.253.117.147
+  port: 443
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: vip.freevpn.cloudns.biz
+  client-fingerprint: firefox
+  ws-opts:
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+    headers:
+      Host: vip.freevpn.cloudns.biz
+- name: 🇲🇽 MX [ws] | 216.238.78.167
+  type: vless
+  server: 216.238.78.167
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: v1n3.11676767.xyz
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
+- name: 🇲🇩 MD [ws] | 194.180.191.200
+  type: vless
+  server: 194.180.191.200
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: v2n5.11676767.xyz
+  client-fingerprint: chrome
+  ws-opts:
+    path: /doujin/channels/cb
+    headers:
+      Host: v2n5.11676767.xyz
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
   - 🇳🇱 NL [R] | 138.16.185.27
+  - 🇳🇱 NL [R] | 195.2.78.181
+  - 🇺🇸 US [ws] | 82.117.84.74
+  - 🇭🇰 HK [ws] | 185.253.117.147
+  - 🇲🇽 MX [ws] | 216.238.78.167
+  - 🇲🇩 MD [ws] | 194.180.191.200
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -67,6 +151,11 @@ proxy-groups:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
   - 🇳🇱 NL [R] | 138.16.185.27
+  - 🇳🇱 NL [R] | 195.2.78.181
+  - 🇺🇸 US [ws] | 82.117.84.74
+  - 🇭🇰 HK [ws] | 185.253.117.147
+  - 🇲🇽 MX [ws] | 216.238.78.167
+  - 🇲🇩 MD [ws] | 194.180.191.200
 - name: 🎯 Direct
   type: select
   proxies:
