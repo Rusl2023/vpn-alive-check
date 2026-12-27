@@ -36,27 +36,39 @@ proxies:
     short-id: b53f8b8c
   servername: apple.com
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
-- name: 🇹🇷 TR [grpc] | 141.98.189.36
+  client-fingerprint: chrome
+- name: 🇩🇪 DE [xhttp] | 79.137.192.68
   type: vless
-  server: 141.98.189.36
+  server: 79.137.192.68
   port: 443
-  uuid: 9f47b9cf-6704-4545-9375-1333f66bbce8
+  uuid: 91a840e8-f33e-42f4-8d82-1612ec893581
   udp: true
   skip-cert-verify: true
-  network: grpc
+  network: xhttp
   encryption: none
   tls: true
-  servername: tr-grpc.offmode.tech
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: tr-grpc
+  servername: de.bimbum.online
+  client-fingerprint: qq
+- name: 🇩🇪 DE  | 185.235.137.80
+  type: vless
+  server: 185.235.137.80
+  port: 443
+  uuid: 06a3a1e6-5ab7-425c-8e25-15a7845dc59a
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  servername: de9.hagrid-connected.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇹🇷 TR [grpc] | 141.98.189.36
+  - 🇩🇪 DE [xhttp] | 79.137.192.68
+  - 🇩🇪 DE  | 185.235.137.80
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -65,7 +77,8 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇹🇷 TR [grpc] | 141.98.189.36
+  - 🇩🇪 DE [xhttp] | 79.137.192.68
+  - 🇩🇪 DE  | 185.235.137.80
 - name: 🎯 Direct
   type: select
   proxies:
