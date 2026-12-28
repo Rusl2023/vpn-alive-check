@@ -37,21 +37,54 @@ proxies:
   servername: apple.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-- name: 🇳🇱 NL [R] | 138.16.185.27
+- name: 🇵🇱 PL [xhttp] | 194.26.229.23
   type: vless
-  server: 138.16.185.27
+  server: 194.26.229.23
   port: 443
-  uuid: Fluffy_VPN-31IiMnqX
+  uuid: 009e50a6-b6fb-30c9-1444-25f5753bbcf6
   udp: true
   skip-cert-verify: true
-  network: tcp
+  network: xhttp
   encryption: none
   tls: true
-  reality-opts:
-    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-  servername: ya.ru
-  flow: xtls-rprx-vision
+  servername: hm.homefen.online
+  client-fingerprint: qq
+- name: 🇺🇸 US [xhttp] | 194.26.229.32
+  type: vless
+  server: 194.26.229.32
+  port: 443
+  uuid: 341ccaff-1985-8ac1-f0de-4f825ced02b5
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: boxev.lunabox.online
   client-fingerprint: chrome
+- name: 🇸🇪 SE [xhttp] | 91.206.15.56
+  type: vless
+  server: 91.206.15.56
+  port: 443
+  uuid: 009e50a6-b6fb-30c9-1444-25f5753bbcf6
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: tw1.livedex.online
+  client-fingerprint: chrome
+- name: 🇱🇻 LV [xhttp] | 194.26.229.36
+  type: vless
+  server: 194.26.229.36
+  port: 443
+  uuid: 009e50a6-b6fb-30c9-1444-25f5753bbcf6
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: offices.officeconnects.online
+  client-fingerprint: firefox
 - name: 🇵🇱 PL [xhttp] | 193.233.247.193
   type: vless
   server: 193.233.247.193
@@ -75,19 +108,31 @@ proxies:
   encryption: none
   tls: true
   servername: vertex.yoopiyo.ru
-  client-fingerprint: chrome
-- name: 🇩🇪 DE [xhttp] | 79.137.192.68
+  client-fingerprint: firefox
+- name: 🇫🇮 FI [xhttp] | 194.26.229.52
   type: vless
-  server: 79.137.192.68
+  server: 194.26.229.52
   port: 443
-  uuid: 91a840e8-f33e-42f4-8d82-1612ec893581
+  uuid: 009e50a6-b6fb-30c9-1444-25f5753bbcf6
   udp: true
   skip-cert-verify: true
   network: xhttp
   encryption: none
   tls: true
-  servername: de.bimbum.online
-  client-fingerprint: firefox
+  servername: liveiz.livedex.online
+  client-fingerprint: chrome
+- name: 🇮🇳 IN [xhttp] | 84.38.184.226
+  type: vless
+  server: 84.38.184.226
+  port: 443
+  uuid: 341ccaff-1985-8ac1-f0de-4f825ced02b5
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: tw2.officeconnects.online
+  client-fingerprint: qq
 - name: 🇩🇪 DE  | 185.235.137.80
   type: vless
   server: 185.235.137.80
@@ -101,22 +146,38 @@ proxies:
   servername: de9.hagrid-connected.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-- name: 🇺🇸 US [ws] | 194.154.28.227
+- name: 🇬🇧 GB [ws] | hub.victoriamet.net
   type: vless
-  server: 194.154.28.227
+  server: hub.victoriamet.net
   port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
   udp: true
   skip-cert-verify: true
   network: ws
   encryption: none
   tls: true
-  servername: vp58.cc.cd
+  servername: hub.victoriamet.net
   client-fingerprint: chrome
   ws-opts:
-    path: /TelegramU0001F1E8U0001F1F3 @VPNine1fp=chromefp=chrome
+    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
     headers:
-      Host: vp58.cc.cd
+      Host: hub.victoriamet.net
+- name: 🇬🇧 GB [ws] | sowt-analitics.me
+  type: vless
+  server: sowt-analitics.me
+  port: 443
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: sowt-analitics.me
+  client-fingerprint: chrome
+  ws-opts:
+    path: /gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9
+    headers:
+      Host: sowt-analitics.me
 - name: 🇬🇧 GB [ws] | 95.129.236.121
   type: vless
   server: 95.129.236.121
@@ -133,34 +194,20 @@ proxies:
     path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
     headers:
       Host: hub.victoriamet.net
-- name: 🇳🇱 NL [ws] | 185.86.145.80
-  type: vless
-  server: 185.86.145.80
-  port: 443
-  uuid: e7028e06-7576-4820-a6bf-5fc841e2faa9
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: tehnomarket-ekb.cc
-  ws-opts:
-    path: /assets/chunk/KauOa99oO_5v
-    headers:
-      Host: tehnomarket-ekb.cc
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇳🇱 NL [R] | 138.16.185.27
+  - 🇵🇱 PL [xhttp] | 194.26.229.23
+  - 🇺🇸 US [xhttp] | 194.26.229.32
+  - 🇸🇪 SE [xhttp] | 91.206.15.56
+  - 🇱🇻 LV [xhttp] | 194.26.229.36
   - 🇵🇱 PL [xhttp] | 193.233.247.193
   - 🇫🇷 FR [xhttp] | 85.192.30.162
-  - 🇩🇪 DE [xhttp] | 79.137.192.68
+  - 🇫🇮 FI [xhttp] | 194.26.229.52
+  - 🇮🇳 IN [xhttp] | 84.38.184.226
   - 🇩🇪 DE  | 185.235.137.80
-  - 🇺🇸 US [ws] | 194.154.28.227
-  - 🇬🇧 GB [ws] | 95.129.236.121
-  - 🇳🇱 NL [ws] | 185.86.145.80
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -169,14 +216,18 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇳🇱 NL [R] | 138.16.185.27
+  - 🇵🇱 PL [xhttp] | 194.26.229.23
+  - 🇺🇸 US [xhttp] | 194.26.229.32
+  - 🇸🇪 SE [xhttp] | 91.206.15.56
+  - 🇱🇻 LV [xhttp] | 194.26.229.36
   - 🇵🇱 PL [xhttp] | 193.233.247.193
   - 🇫🇷 FR [xhttp] | 85.192.30.162
-  - 🇩🇪 DE [xhttp] | 79.137.192.68
+  - 🇫🇮 FI [xhttp] | 194.26.229.52
+  - 🇮🇳 IN [xhttp] | 84.38.184.226
   - 🇩🇪 DE  | 185.235.137.80
-  - 🇺🇸 US [ws] | 194.154.28.227
+  - 🇬🇧 GB [ws] | hub.victoriamet.net
+  - 🇬🇧 GB [ws] | sowt-analitics.me
   - 🇬🇧 GB [ws] | 95.129.236.121
-  - 🇳🇱 NL [ws] | 185.86.145.80
 - name: 🎯 Direct
   type: select
   proxies:
