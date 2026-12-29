@@ -36,96 +36,29 @@ proxies:
     short-id: b53f8b8c
   servername: apple.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇪🇸 ES [ws] | 194.154.28.227
-  type: vless
-  server: 194.154.28.227
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: vp58.cc.cd
-  client-fingerprint: chrome
-  ws-opts:
-    path: /TelegramU0001F1E8U0001F1F3 @VPNine1fp=chromefp=chrome
-    headers:
-      Host: vp58.cc.cd
-- name: 🇩🇪 DE [ws] | 94.247.142.1
-  type: vless
-  server: 94.247.142.1
-  port: 443
-  uuid: 528dbfe8-d8bc-4fc6-b043-7f8997cffbfe
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
-- name: 🇺🇸 US [ws] | 185.253.117.147
-  type: vless
-  server: 185.253.117.147
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: vip.freevpn.cloudns.biz
   client-fingerprint: firefox
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇲🇩 MD [ws] | 194.180.191.200
+- name: 🇬🇧 GB [R] | 194.164.31.175
   type: vless
-  server: 194.180.191.200
+  server: 194.164.31.175
   port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: 3c82bbe9-ad4c-4c13-a0d7-da693881b02f
   udp: true
   skip-cert-verify: true
-  network: ws
+  network: tcp
   encryption: none
   tls: true
-  servername: v2n5.11676767.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /doujin/channels/cb
-    headers:
-      Host: v2n5.11676767.xyz
-- name: 🇲🇽 MX [ws] | 216.238.78.167
-  type: vless
-  server: 216.238.78.167
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: v1n3.11676767.xyz
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
+  reality-opts:
+    public-key: Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E
+    short-id: a8f46df4
+  servername: apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇪🇸 ES [ws] | 194.154.28.227
-  - 🇩🇪 DE [ws] | 94.247.142.1
-  - 🇺🇸 US [ws] | 185.253.117.147
-  - 🇲🇩 MD [ws] | 194.180.191.200
-  - 🇲🇽 MX [ws] | 216.238.78.167
+  - 🇬🇧 GB [R] | 194.164.31.175
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -134,11 +67,7 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇪🇸 ES [ws] | 194.154.28.227
-  - 🇩🇪 DE [ws] | 94.247.142.1
-  - 🇺🇸 US [ws] | 185.253.117.147
-  - 🇲🇩 MD [ws] | 194.180.191.200
-  - 🇲🇽 MX [ws] | 216.238.78.167
+  - 🇬🇧 GB [R] | 194.164.31.175
 - name: 🎯 Direct
   type: select
   proxies:
