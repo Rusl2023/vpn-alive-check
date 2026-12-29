@@ -37,28 +37,11 @@ proxies:
   servername: apple.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-- name: 🇬🇧 GB [R] | 194.164.31.175
-  type: vless
-  server: 194.164.31.175
-  port: 443
-  uuid: 3c82bbe9-ad4c-4c13-a0d7-da693881b02f
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  encryption: none
-  tls: true
-  reality-opts:
-    public-key: Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E
-    short-id: a8f46df4
-  servername: apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇬🇧 GB [R] | 194.164.31.175
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -67,7 +50,6 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇬🇧 GB [R] | 194.164.31.175
 - name: 🎯 Direct
   type: select
   proxies:
