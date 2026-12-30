@@ -37,11 +37,125 @@ proxies:
   servername: apple.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
+- name: 🇳🇱 NL [R] | 81.26.186.53
+  type: vless
+  server: 81.26.186.53
+  port: 443
+  uuid: 07af9d6f-b6c2-41e5-a4ac-13b88b28df4e
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: Y_8zRhUBa3u3IpIkQWE0HrT62UMSzSz4D6C20VpVgVg
+    short-id: f8beab26
+  servername: max.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: qq
+- name: 🇬🇧 GB [R] | 194.164.31.175
+  type: vless
+  server: 194.164.31.175
+  port: 443
+  uuid: 3c82bbe9-ad4c-4c13-a0d7-da693881b02f
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E
+    short-id: a8f46df4
+  servername: apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+- name: 🇳🇱 NL [R] | 83.166.236.93
+  type: vless
+  server: 83.166.236.93
+  port: 443
+  uuid: 07af9d6f-b6c2-41e5-a4ac-13b88b28df4e
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  encryption: none
+  tls: true
+  reality-opts:
+    public-key: Y_8zRhUBa3u3IpIkQWE0HrT62UMSzSz4D6C20VpVgVg
+    short-id: f8beab26
+  servername: max.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: qq
+- name: 🇧🇬 BG [xhttp] | 185.72.146.239
+  type: vless
+  server: 185.72.146.239
+  port: 443
+  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+  udp: true
+  skip-cert-verify: true
+  network: xhttp
+  encryption: none
+  tls: true
+  servername: api-bl.data-media-social.org
+  client-fingerprint: qq
+- name: 🇬🇧 GB [ws] | cdn.werfad.online
+  type: vless
+  server: cdn.werfad.online
+  port: 443
+  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: cdn.werfad.online
+  client-fingerprint: qq
+  ws-opts:
+    path: /ws/ek7Qp2mZ
+    headers:
+      Host: cdn.werfad.online
+- name: 🇬🇧 GB [ws] | 82.202.183.10
+  type: vless
+  server: 82.202.183.10
+  port: 443
+  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: cdn.werfad.online
+  client-fingerprint: firefox
+  ws-opts:
+    path: /ws/ek7Qp2mZ
+    headers:
+      Host: cdn.werfad.online
+- name: 🇲🇽 MX [ws] | 216.238.78.167
+  type: vless
+  server: 216.238.78.167
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: v1n3.11676767.xyz
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
+  - 🇳🇱 NL [R] | 81.26.186.53
+  - 🇬🇧 GB [R] | 194.164.31.175
+  - 🇳🇱 NL [R] | 83.166.236.93
+  - 🇧🇬 BG [xhttp] | 185.72.146.239
+  - 🇬🇧 GB [ws] | cdn.werfad.online
+  - 🇬🇧 GB [ws] | 82.202.183.10
+  - 🇲🇽 MX [ws] | 216.238.78.167
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -50,6 +164,13 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
+  - 🇳🇱 NL [R] | 81.26.186.53
+  - 🇬🇧 GB [R] | 194.164.31.175
+  - 🇳🇱 NL [R] | 83.166.236.93
+  - 🇧🇬 BG [xhttp] | 185.72.146.239
+  - 🇬🇧 GB [ws] | cdn.werfad.online
+  - 🇬🇧 GB [ws] | 82.202.183.10
+  - 🇲🇽 MX [ws] | 216.238.78.167
 - name: 🎯 Direct
   type: select
   proxies:
