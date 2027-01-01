@@ -37,28 +37,11 @@ proxies:
   servername: apple.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
-- name: 🇲🇩 MD [ws] | 194.180.191.200
-  type: vless
-  server: 194.180.191.200
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  encryption: none
-  tls: true
-  servername: v2n5.11676767.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /doujin/channels/cb
-    headers:
-      Host: v2n5.11676767.xyz
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇲🇩 MD [ws] | 194.180.191.200
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -67,7 +50,6 @@ proxy-groups:
   proxies:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
-  - 🇲🇩 MD [ws] | 194.180.191.200
 - name: 🎯 Direct
   type: select
   proxies:
