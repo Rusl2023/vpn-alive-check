@@ -53,12 +53,29 @@ proxies:
     path: /entry/aleque/nl4
     headers:
       Host: nl4-ru.node.aleque-cdn.net
+- name: 🇳🇱 NL [ws] | 31.177.111.173
+  type: vless
+  server: 31.177.111.173
+  port: 443
+  uuid: 98582180-51b5-4d51-88c7-a6b56ad9217c
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  encryption: none
+  tls: true
+  servername: sigmacaspi.com
+  client-fingerprint: qq
+  ws-opts:
+    path: /2deee175bc8715b3ws
+    headers:
+      Host: sigmacaspi.com
 proxy-groups:
 - name: 🚀 Auto
   type: url-test
   proxies:
   - 🇺🇸 US [R] | 23.238.110.6
   - 🇷🇴 RO [ws] | 178.236.254.198
+  - 🇳🇱 NL [ws] | 31.177.111.173
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
@@ -68,6 +85,7 @@ proxy-groups:
   - 🚀 Auto
   - 🇺🇸 US [R] | 23.238.110.6
   - 🇷🇴 RO [ws] | 178.236.254.198
+  - 🇳🇱 NL [ws] | 31.177.111.173
 - name: 🎯 Direct
   type: select
   proxies:
